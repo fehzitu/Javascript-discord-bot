@@ -1,4 +1,4 @@
-## 👑 Killua Bot
+## 👑 Javascript Discord Bot
 
 > Official bot of the **Drakay** Discord server.  
 > Built to apply and improve JavaScript skills using Node.js and Discord.js.
