@@ -1,11 +1,9 @@
-## 👑 Javascript Discord Bot
-
-> Official bot of the **Drakay** Discord server.  
+## 👑 Javascript discord Bot
+> Official bot of the my Discord server.  
 > Built to apply and improve JavaScript skills using Node.js and Discord.js.
 
 ## 📌 About The Project
-
-Killua Bot is a fully custom Discord bot developed from scratch for the **Drakay** server.
+This Bot is a fully custom Discord bot developed from scratch for the my server.
 
 The main goals of this project are:
 
@@ -19,60 +17,23 @@ The main goals of this project are:
 This project focuses not only on features, but also on code quality, structure, and long-term scalability.
 
 ## 🚀 Technologies Used
-
 - Node.js  
 - Npm  
 - Discord.js  
 - Modular command & event architecture  
 
 ## 🧠 Current / Planned Features
-
-- [x] Automatic logs
+- [ ] Automatic logs
 - [ ] Persistent log
-- [x] Basic command handler
-- [x] Event handler system
-- [x] Slash commands
-- [x] Prefix commands
+- [ ] Basic command handler
+- [ ] Event handler system
+- [ ] Slash commands
+- [ ] Prefix commands
 - [ ] Fun commands
 - [ ] Leveling system
 - [ ] Economy system
 - [ ] Moderation system
 - [ ] Database integration (future)
-
-## 📂 Project Structure
-```shell
-📦 killua
-┣ 📜 package.json (everything we use here)
-┣ 📜 .env (your env)
-┣ 📜 .env.example (how you will use .env)
-┣ 📜 users.json (users db)
-┗ 📂 src
-  ┣ 📜 index.js (bot main core and login)
-  ┣ 📂 config
-  ┃ ┗ 📜 this files configure our bot
-  ┣ 📂 deploy
-  ┃ ┗ 📜 deploy-commands.js (deploy all commands)
-  ┣ 📂 utils
-  ┃ ┗ 📂 achievements (achievements system)
-  ┃ ┗ 📜 files to create sys logic, helpers and other
-  ┣ 📂 components
-  ┃ ┗ 📜 files to create UI
-  ┣ 📂 commands
-  ┃ ┗ 📜 every .js file here is a command
-  ┣ 📂 interactions
-  ┃ ┗ 📂 every type of interactions
-  ┣ 📂 structures
-  ┃ ┗ 📂 system structure like patterns
-  ┗ 📂 events
-    ┣ 📂 client
-    ┃ ┗ 📜 client events
-    ┣ 📂 messages
-    ┃ ┗ 📜 messages handler
-    ┣ 📂 interactions
-    ┃ ┗ 📜 interactions handler
-    ┗ 📂 guild
-      ┗ 📜 guild events
-```
 
 Structured in a modular way to ensure scalability and easy maintenance.
 
@@ -93,7 +54,6 @@ module.exports = {
 ```
 
 ## ⚙️ How To Run The Project
-
 ```shell
 1️⃣ Clone the repository:
 - git clone [repo link]
@@ -112,7 +72,7 @@ PREFIX=prefix_here
 ```
 
 ## 🎯 Project Purpose
-``Killua Bot represents``:
+``Bot represents``:
 - **Practical JavaScript experience**
 - **Clean architecture learning**
 - **Real Discord API interaction**
@@ -126,15 +86,6 @@ PREFIX=prefix_here
 - **Advanced community tools**
 - **Production-ready deployment**
 
-## 💭 To do:
-- [ ] Finish profile system
-- [ ] Finish karma system
-- [ ] Finish some details on commands
-- [ ] Add some menus with buttons and routes
-- [ ] Add some components like: dropdown menus, buttons, links, etc.
-- [ ] Refactor all base commands to add buttons and menus
-
 ## 👨💻 Developer
-
 ### ``fehzitu`` 💚
 Developer focused on continuous growth and real-world experience
