@@ -140,4 +140,4 @@ vite.config.ts.timestamp-*
 
 # bot files
 config.json
-users.json
+!.config.example.json
