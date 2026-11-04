@@ -22,11 +22,13 @@ client.on(Events.InteractionCreate, async (interaction) => {
 	if (!interaction.isChatInputCommand()) return;
 	const command = interaction.client.commands.get(interaction.commandName);
 
+    // Command error log
 	if (!command) {
 		console.error(`No command matching ${interaction.commandName} was found`);
 		return;
 	};
 
+    // Command handler
 	try {
 		await command.execute(interaction);
 	} catch (error) {
@@ -46,4 +48,6 @@ client.on(Events.InteractionCreate, async (interaction) => {
 });
 
 // Log in to Discord with your client's token
-client.login(token);
+client.login(token).catch(err => {
+    console.error(`Erro no login: ${err.message}`);
+});
