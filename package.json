@@ -1,5 +1,34 @@
 {
-  "dependencies": {
-    "discord.js": "^14.28.1"
+  "name": "javascript-discord-bot",
+  "version": "1.0.0",
+  "description": "> Official bot of the my Discord server.   > Built to apply and improve JavaScript skills using Node.js and Discord.js.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fehzitu/Javascript-discord-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/fehzitu/Javascript-discord-bot/issues"
+  },
+  "homepage": "https://github.com/fehzitu/Javascript-discord-bot#readme",
+    "dependencies": {
+    "discord-api-types": "^0.38.57",
+    "discord.js": "^14.28.1",
+    "fast-deep-equal": "^3.1.3",
+    "lodash": "^4.18.1",
+    "lodash.snakecase": "^4.1.1",
+    "magic-bytes.js": "^1.13.1",
+    "ts-mixer": "^6.0.4",
+    "tslib": "^2.9.1",
+    "undici": "^6.29.1",
+    "undici-types": "^8.9.0",
+    "ws": "^8.22.1"
   }
 }
