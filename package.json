@@ -1,30 +1,5 @@
 {
-  "name": "killua",
-  "version": "1.0.0",
-  "description": "Js discord bot",
-  "main": "index.js",
-  "scripts": {
-    "start": "node src/deploy/deploy-commands.js && node src/.",
-    "dev": "node src/deploy/deploy-commands.js && nodemon src/."
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/fehzitu/Killua.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/fehzitu/Killua/issues"
-  },
-  "homepage": "https://github.com/fehzitu/Killua#readme",
   "dependencies": {
-    "@discordjs/builders": "^1.14.1",
-    "@discordjs/rest": "^2.6.1",
-    "discord-api-types": "^0.38.47",
-    "discord.js": "^13.17.1",
-    "dotenv": "^17.4.2",
-    "nodemon": "^3.1.14"
+    "discord.js": "^14.28.1"
   }
 }
