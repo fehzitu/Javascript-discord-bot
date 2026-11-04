@@ -41,7 +41,8 @@ for (const folder of commandFolders) {
 // Execute an action when client receives any interaction
 client.on(Events.InteractionCreate, (interaction) => {
 	if (!interaction.isChatInputCommand()) return; 
-	// console.log(interaction);
+	console.log(interaction);
+	interaction.reply('My interactions are under development!');
 });
 
 // Log in to Discord with your client's token
