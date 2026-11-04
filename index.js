@@ -38,5 +38,11 @@ for (const folder of commandFolders) {
 	}
 };
 
+// Execute an action when client receives any interaction
+client.on(Events.InteractionCreate, (interaction) => {
+	if (!interaction.isChatInputCommand()) return; 
+	// console.log(interaction);
+});
+
 // Log in to Discord with your client's token
 client.login(token);
