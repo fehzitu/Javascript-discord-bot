@@ -33,7 +33,7 @@ for (const folder of commandFolders) {
 // The distinction between `client: Client<boolean>` and `readyClient: Client<true>` is important for TypeScript developers.
 // It makes some properties non-nullable.
 client.once(Events.ClientReady, (readyClient) => {
-	console.log(`<> ${readyClient.user.tag} is now online! <>`);
+	console.log(`${readyClient.user.tag} is now online!`);
 });
 
 // Execute an action when client receives any interaction

@@ -60,17 +60,16 @@ module.exports = {
 1️⃣ Clone the repository:
 - git clone [repo link]
 
-2️⃣ Install dependencies:
+2️⃣ Open project:
+- cd [repo-name]
+
+3️⃣ Install dependencies:
 - npm install
 
-3️⃣ Configure your bot token and id on .env:
+4️⃣ Configure your bot token and id on .env:
 TOKEN=token_here
 CLIENT_ID=bot_id_here
 PREFIX=prefix_here
-
-4️⃣ Start the bot:
-- npm run start
-- npm run dev (auto reload)
 ```
 
 ## 🎯 Project Purpose
