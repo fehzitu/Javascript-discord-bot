@@ -25,10 +25,9 @@ This project focuses not only on features, but also on code quality, structure, 
 ## 🧠 Current / Planned Features
 - [ ] Automatic logs
 - [ ] Persistent log
-- [ ] Basic command handler
+- [x] Basic command handler
 - [ ] Event handler system
-- [ ] Slash commands
-- [ ] Prefix commands
+- [x] Slash commands
 - [ ] Fun commands
 - [ ] Leveling system
 - [ ] Economy system
@@ -53,19 +52,22 @@ module.exports = {
 
 ## ⚙️ How To Run The Project
 ```shell
-1️⃣ Clone the repository:
+1 Clone the repository:
 - git clone [repo link]
 
-2️⃣ Open project:
+2 Open project:
 - cd [repo-name]
 
-3️⃣ Install dependencies:
+3 Install dependencies:
 - npm install
 
-4️⃣ Configure your bot token and id on .env:
+4 Configure your bot token and id on .env:
 TOKEN=token_here
 CLIENT_ID=bot_id_here
 PREFIX=prefix_here
+
+5 Run:
+npm run start
 ```
 
 ## 🎯 Project Purpose
