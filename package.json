@@ -4,7 +4,7 @@
   "description": "> Official bot of the my Discord server.   > Built to apply and improve JavaScript skills using Node.js and Discord.js.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node deploy-commands.js && node ."
   },
   "repository": {
     "type": "git",

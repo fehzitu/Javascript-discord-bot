@@ -40,17 +40,13 @@ Structured in a modular way to ensure scalability and easy maintenance.
 <!--
 ## 📜 Command Structure
 ```js
-// imports
+const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
-    data: ...,   // slash command data
-    name: ...,   // prefix command name
-
-    async execute(ctx, args) {
-        // detect command type
-        // command logic
-        // reply interaction
-    }
+	data: new SlashCommandBuilder().setName('commandname').setDescription('Command description!'),
+	async execute(interaction) {
+		await interaction.reply('Response!');
+	}
 };
 ```
 -->

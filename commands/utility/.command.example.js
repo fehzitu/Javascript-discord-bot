@@ -8,5 +8,5 @@ module.exports = {
 	// The simplest way to acknowledge and respond to an interaction is the interaction.reply() method
 	async execute(interaction) {
 		await interaction.reply('Response!');
-	},
+	}
 };
