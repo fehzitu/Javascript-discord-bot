@@ -50,6 +50,7 @@ client.on(Events.InteractionCreate, async (interaction) => {
     // Command handler
 	try {
 		await command.execute(interaction);
+		console.log(`> 🤖Command /${interaction.commandName} used by: 👤${interaction.user.username}`);
 	} catch (error) {
 		console.error(error);
 		if (interaction.replied || interaction.deferred) {
