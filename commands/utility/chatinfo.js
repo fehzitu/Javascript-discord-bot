@@ -10,7 +10,7 @@ module.exports = {
 	    }, server = {
 	        name: ctx.guild?.name,
 	        id: ctx.guildId
-	    }, channel: {
+	    }, channel = {
 	        name: ctx.channel?.name,
 	        id: ctx.channelId
 	    };
