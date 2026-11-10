@@ -1,7 +1,12 @@
+function createEmbed() {
+    console.log('Ok create embed');
+};
+
+function createButton() {
+    console.log('Ok create button');
+};
+
 module.exports = {
-    function createEmbed(user, target) {},
-
-    function createButton(user, target) {},
-
-    function createMenu(user, target) {}
+    createEmbed,
+    createButton
 };
