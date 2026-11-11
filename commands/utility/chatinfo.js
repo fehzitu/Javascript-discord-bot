@@ -3,7 +3,7 @@ const { SlashCommandBuilder } = require('discord.js');
 module.exports = {
 	data: new SlashCommandBuilder().setName('chatinfo').setDescription('Provides some info from this chat'),
 	async execute(ctx) {
-	    // get user data and where we used the interaction (server, group or dm)
+	    // Get user data and where we used the interaction (server, group or dm)
 	    const user = {
 	        name: ctx.user.tag,
 	        id: ctx.user.id
@@ -14,6 +14,9 @@ module.exports = {
 	        name: ctx.channel?.name,
 	        id: ctx.channelId
 	    };
+
+	    // See all custom components
+	    console.log(ctx.client.components);
 
 	    await ctx.reply('🤖');
 	}

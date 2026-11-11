@@ -4,13 +4,13 @@ const path = require('node:path');
 const { Client, Collection, Events, GatewayIntentBits, MessageFlags } = require('discord.js');
 const { token } = require('./config.json');
 
-// Importing all custom components
-const components = require('./customComponents/components.js');
-
 // Create a new client instance
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
-// Set all components into the client
+// Importing all custom components
+const components = require('./customComponents/components.js');
+
+// Set all custom components object
 client.components = components;
 
 // Use Js collections to save all commands as a list
