@@ -1,13 +1,11 @@
 // Require the necessary discord.js classes
 const fs = require('node:fs');
 const path = require('node:path');
-const { Client, Collection, Events, GatewayIntentBits, MessageFlags } = require('discord.js');
+const { Client, Collection, Events, GatewayIntentBits } = require('discord.js');
 const { token } = require('./config.json');
 
-// Create a new client instance
-const client = new Client({
-    intents: [GatewayIntentBits.Guilds]
-});
+// Create a new client instance with ALL discord intents
+const client = new Client({intents: Object.values(GatewayIntentBits)});
 
 // Importing all custom components
 const components = require('./customComponents/components.js');
