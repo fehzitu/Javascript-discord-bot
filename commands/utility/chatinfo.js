@@ -16,7 +16,7 @@ module.exports = {
 	    };
 
 	    // See all custom components
-	    console.log(ctx.client.components);
+	    // console.log(ctx.client.components);
 
 	    await ctx.reply('🤖');
 	}
