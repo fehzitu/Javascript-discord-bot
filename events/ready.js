@@ -5,6 +5,6 @@ module.exports = {
 	once: true,
 	execute(client) {
 	    // When the client is ready, run this code (only once).
-		console.log(`Ready! Logged in as ${client.user.username}`);
+		console.log(`${client.user.username} is now online!`);
 	}
 };

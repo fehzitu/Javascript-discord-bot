@@ -2,7 +2,7 @@ const { Events } = require('discord.js');
 
 module.exports = {
 	name: Events.MessageCreate,
-	async execute(client, message) {
-	    console.log(`${message.author.globalName}: ${message.content}`);
+	async execute(message) {
+	    console.log(message.author.globalName, `say: ${message.content}`);
 	}
 };
