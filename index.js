@@ -42,37 +42,6 @@ client.once(Events.ClientReady, (readyClient) => {
 	console.log(`${readyClient.user.tag} is now online!`);
 });
 
-// Execute an action when client receives any interaction
-client.on(Events.InteractionCreate, async (interaction) => {
-	if (!interaction.isChatInputCommand()) return;
-	const command = interaction.client.commands.get(interaction.commandName);
-
-    // Command error log
-	if (!command) {
-		console.error(`No command matching ${interaction.commandName} was found`);
-		return;
-	};
-
-    // Command handler
-	try {
-		await command.execute(interaction);
-		console.log(`> 🤖 Command /${interaction.commandName} used by: ${interaction.user.username}`);
-	} catch (error) {
-		console.error(error);
-		if (interaction.replied || interaction.deferred) {
-			await interaction.followUp({
-				content: 'There was an error while executing this command!',
-				flags: MessageFlags.Ephemeral,
-			});
-		} else {
-			await interaction.reply({
-				content: 'There was an error while executing this command!',
-				flags: MessageFlags.Ephemeral,
-			});
-		}
-	};
-});
-
 // Log in to Discord with your client's token
 client.login(token).catch(err => {
     console.error(`Erro no login: ${err.message}`);
