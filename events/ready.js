@@ -5,6 +5,6 @@ module.exports = {
 	once: true,
 	execute(client) {
 	    // When the client is ready, run this code (only once).
-		console.log(`${client.user.username} is now online!`);
+		console.log(`Our bot / app (${client.user.username}) is now online`);
 	}
 };
