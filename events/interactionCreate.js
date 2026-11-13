@@ -16,7 +16,7 @@ module.exports = {
         // Command handler
     	try {
     		await command.execute(interaction);
-    		console.log(`> 🤖 Command /${interaction.commandName} used by: ${interaction.user.username}`);
+    		console.log(interaction.user.globalName, `used: /${interaction.commandName}`);
     	} catch (error) {
     		console.error(error);
     		if (interaction.replied || interaction.deferred) {
