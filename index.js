@@ -35,13 +35,6 @@ for (const folder of commandFolders) {
 	}
 };
 
-// When the client is ready, run this code (only once).
-// The distinction between `client: Client<boolean>` and `readyClient: Client<true>` is important for TypeScript developers.
-// It makes some properties non-nullable.
-client.once(Events.ClientReady, (readyClient) => {
-	console.log(`${readyClient.user.tag} is now online!`);
-});
-
 // Log in to Discord with your client's token
 client.login(token).catch(err => {
     console.error(`Erro no login: ${err.message}`);
