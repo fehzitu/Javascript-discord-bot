@@ -15,9 +15,7 @@ module.exports = {
 	        id: ctx.channelId
 	    };
 
-	    // See all custom components
-	    // console.log(ctx.client.components);
-
+        // Reply interaction
 	    await ctx.reply('🤖');
 	}
 };
