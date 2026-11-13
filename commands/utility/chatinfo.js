@@ -2,20 +2,20 @@ const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
 	data: new SlashCommandBuilder().setName('chatinfo').setDescription('Provides some info from this chat'),
-	async execute(ctx) {
+	async execute(interaction) {
 	    // Get user data and where we used the interaction (server, group or dm)
 	    const user = {
-	        name: ctx.user.tag,
-	        id: ctx.user.id
+	        name: interaction.user.globalName,
+	        id: interaction.user.id
 	    }, server = {
-	        name: ctx.guild?.name,
-	        id: ctx.guildId
+	        name: interaction.guild?.name == undefined? 'Dm / Group': interaction.guild?.name,
+	        id: interaction.guildId == null? 'No guild id': interaction.guildId
 	    }, channel = {
-	        name: ctx.channel?.name,
-	        id: ctx.channelId
+	        name: interaction.channel?.name == undefined? 'No channel name': interaction.channel?.name,
+	        id: interaction.channelId
 	    };
 
         // Reply interaction
-	    await ctx.reply('🤖');
+	    await interaction.reply(`>>> **👤 ${user.name}\n🪪 ${user.id}\n🏠 ${server.name}\n🖥 ${server.id}\n🎯 ${channel.name}\n📧 ${channel.id}**`);
 	}
 };
