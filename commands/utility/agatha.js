@@ -4,6 +4,6 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('agatha').setDescription('Just an test command!'),
 	async execute(interaction) {
-	    await interaction.reply('⚜️');
+	    await interaction.reply('Under in construction ⚜️');
 	}
 };
