@@ -16,6 +16,9 @@ client.components = components;
 // Use Js collections to save all commands as a list
 client.commands = new Collection();
 
+// Use collections to create cooldown system
+client.cooldowns = new Collection();
+
 // Commands path
 const foldersPath = path.join(__dirname, 'commands');
 const commandFolders = fs.readdirSync(foldersPath);
