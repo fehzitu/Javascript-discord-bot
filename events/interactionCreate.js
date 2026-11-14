@@ -33,7 +33,7 @@ module.exports = {
 	        if (now < expirationTime) {
 	            const expiredTimestamp = Math.round(expirationTime / 1_000);
 	            return interaction.reply({
-	                content: `Please wait, you are on a cooldown for \`${command.data.name}\`. You can use it again <t:${expiredTimestamp}:R>.`,
+	                content: `Don't spam /\`${command.data.name}\` please. Wait <t:${expiredTimestamp}:R>.`,
 	                flags: MessageFlags.Ephemeral
 	            });
 	        };
