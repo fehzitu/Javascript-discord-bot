@@ -1,6 +1,9 @@
 const { SlashCommandBuilder, MessageFlags } = require('discord.js');
 
 module.exports = {
+    // 5 seconds cooldown
+    cooldown: 5,
+    // On data we add our command settings
 	data: new SlashCommandBuilder()
 		.setName('reload')
 		.setDescription('Reloads a command.')
@@ -18,15 +21,18 @@ module.exports = {
         // Delete command from local memory
 		delete require.cache[require.resolve(`./${command.data.name}.js`)];
 
-        // Reload command on the memory
+        // Reload command on bot memory
         try {
         	const newCommand = require(`./${command.data.name}.js`);
         	interaction.client.commands.set(newCommand.data.name, newCommand);
+
+        	// Reply when finish
         	await interaction.reply({
         	    content: `Command **/${newCommand.data.name}** was reloaded`,
         	    flags: MessageFlags.Ephemeral
         	});
         } catch (error) {
+            // Error log and response
         	console.error(error);
         	await interaction.reply({
         	    content: `There was an error while reloading a command ${command.data.name}:\n${error.message}`,
