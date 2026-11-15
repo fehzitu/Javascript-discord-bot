@@ -9,13 +9,24 @@ module.exports = {
 		.setDescription('Reloads a command.')
 		.addStringOption((option) => option.setName('command').setDescription('Select a command to reload').setRequired(true)),
 	async execute(interaction) {
+	    // Check to only adm use this command
+	    if (interaction.user.id !== '830634043560296468') {
+	        return interaction.reply({
+	            content: 'Only **<@830634043560296468>** can use this command!',
+	            flags: MessageFlags.Ephemeral
+	        });
+	    };
+
 	    // Check command name
 	    const commandName = interaction.options.getString('command', true).toLowerCase();
 		const command = interaction.client.commands.get(commandName);
 
 		// Reply if an error
 		if (!command) {
-			return interaction.reply(`There is no command with name **${commandName}**!`);
+			return interaction.reply({
+			    content: `There is no command with name **${commandName}**!`,
+			    flags: MessageFlags.Ephemeral
+			});
 		};
 
         // Delete command from local memory
