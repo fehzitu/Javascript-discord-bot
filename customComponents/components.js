@@ -1,4 +1,4 @@
-const { ActionRowBuilder } = require('discord.js');
+const { ActionRowBuilder, ButtonBuilder, ButtonStyle } = require('discord.js');
 
 function createEmbed() {
     console.log('Ok create embed');
@@ -7,12 +7,19 @@ function createEmbed() {
 // Row components must be an non empty array
 function createRow(components) {
 	// Create row
-	let row = new ActionRowBuilder();
-	
+	const row = new ActionRowBuilder();
+
+	// Default button (temp)
+	const defaultButton = new ButtonBuilder()
+		.setDisabled(true)
+		.setLabel('discord.js docs')
+		.setURL('https://discord.js.org')
+		.setStyle(ButtonStyle.Link);
+
 	// Check if components are empty
-	components.length == 0? row = ['empty array']: components.map(component => {
+	!components.length == 0? components.map(component => {
 		row.addComponents(component);
-	});
+	}): row.addComponents(defaultButton);
 
 	// Return our row
 	return row;
