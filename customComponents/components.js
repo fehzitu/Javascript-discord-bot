@@ -18,9 +18,8 @@ function createRow(components) {
 
 	// Default link button (temp)
 	const defaultLinkButton = new ButtonBuilder()
-		.setDisabled(true)
-		.setLabel('Support')
-		.setURL('https://discord.js.org')
+		.setLabel('Join our server')
+		.setURL('https://discord.gg/nQcVgTe8zQ')
 		.setStyle(ButtonStyle.Link);
 
 	// Check if components are empty
