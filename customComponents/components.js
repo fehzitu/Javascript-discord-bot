@@ -11,7 +11,6 @@ function createRow(components) {
 
 	// Default button (temp)
 	const defaultButton = new ButtonBuilder()
-		.setDisabled(true)
 		.setCustomId('defaultButton')
 		.setLabel('❌️')
 		.setStyle(ButtonStyle.Secondary);
