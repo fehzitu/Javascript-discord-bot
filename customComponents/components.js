@@ -13,13 +13,13 @@ function createRow(components) {
 	const defaultButton = new ButtonBuilder()
 		.setDisabled(true)
 		.setCustomId('defaultButton')
-		.setLabel('discord.js docs')
-		.setStyle(ButtonStyle.Success);
+		.setLabel('❌️')
+		.setStyle(ButtonStyle.Secondary);
 
 	// Default link button (temp)
 	const defaultLinkButton = new ButtonBuilder()
 		.setDisabled(true)
-		.setLabel('discord.js docs')
+		.setLabel('Support')
 		.setURL('https://discord.js.org')
 		.setStyle(ButtonStyle.Link);
 
