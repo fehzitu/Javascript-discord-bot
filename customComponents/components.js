@@ -18,10 +18,10 @@ function createRow(components) {
 function createButton(buttons) {
 	// Default buttons
 	const defaultButton = new ButtonBuilder()
-		.setDisabled(true)
-		.setCustomId('defaultButton')
-		.setLabel('No button created ❌️')
-		.setStyle(ButtonStyle.Secondary);
+	.setDisabled(true)
+	.setCustomId('defaultButton')
+	.setLabel('❌️')
+	.setStyle(ButtonStyle.Secondary);
 
 	// Default link button (temp)
 	const defaultLinkButton = new ButtonBuilder()
@@ -29,12 +29,27 @@ function createButton(buttons) {
 		.setURL('https://discord.gg/nQcVgTe8zQ')
 		.setStyle(ButtonStyle.Link);
 
-	// Check if components are empty
-	buttons == undefined || buttons.length == 0? buttons = [defaultButton, defaultLinkButton]: buttons.map(button => {
-		new ButtonBuilder
-			.setCustomId(button.id || `${crypto.randomUUID()}`)
-			.setLabel(button.label || '❓️')
-			.setStyle(buttons.style || ButtonStyle.Secondary);
+	// Check if buttons are an empty array
+	if (buttons == undefined || buttons.length == 0) {
+		// Return 2 default buttons
+		return buttons = [defaultButton, defaultLinkButton];
+	};
+
+	// Create an button for each button on array
+	buttons.forEach(button => {
+		// Get button data
+		const id = button.id || `${crypto.randomUUID()}`;
+		const label = button.label || '❓️';
+		const style = buttons.style || ButtonStyle.Secondary;
+
+		// Finish and return everything
+		const btn = new ButtonBuilder()
+		.setCustomId(id)
+		.setLabel(label)
+		.setStyle(style);
+
+		// Send the button to the array
+		buttons.push(btn);
 	});
 
 	// Return our buttons
@@ -46,7 +61,7 @@ function createEmbed() {
 };
 
 module.exports = {
-    createEmbed,
     createRow,
-    createButton
+    createButton,
+    createEmbed
 };
