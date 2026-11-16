@@ -6,6 +6,7 @@ module.exports = {
 	async execute(interaction) {
 		const button = new ButtonBuilder()
 		.setDisabled(true)
+		.setCustomId('testButton')
 		.setLabel('my button :)')
 		.setStyle(ButtonStyle.Success);
 
