@@ -4,7 +4,7 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('An test command'),
 	async execute(interaction) {
-		let row = interaction.client.components.createRow();
+		const row = interaction.client.components.createRow(interaction.client.components.createButton([{}]));
 
 	    await interaction.reply({
 	    	content: '**Everything ok**',

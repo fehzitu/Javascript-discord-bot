@@ -18,8 +18,9 @@ function createRow(components) {
 function createButton(buttons) {
 	// Default buttons
 	const defaultButton = new ButtonBuilder()
+		.setDisabled(true)
 		.setCustomId('defaultButton')
-		.setLabel('❌️')
+		.setLabel('No button created ❌️')
 		.setStyle(ButtonStyle.Secondary);
 
 	// Default link button (temp)
@@ -27,9 +28,16 @@ function createButton(buttons) {
 		.setLabel('Join our server')
 		.setURL('https://discord.gg/nQcVgTe8zQ')
 		.setStyle(ButtonStyle.Link);
-	
-	buttons = [defaultButton, defaultLinkButton];
 
+	// Check if components are empty
+	buttons == undefined || buttons.length == 0? buttons = [defaultButton, defaultLinkButton]: buttons.map(button => {
+		new ButtonBuilder
+			.setCustomId(button.id || `${crypto.randomUUID()}`)
+			.setLabel(button.label || '❓️')
+			.setStyle(buttons.style || ButtonStyle.Secondary);
+	});
+
+	// Return our buttons
 	return buttons;
 };
 
