@@ -1,10 +1,10 @@
-const { SlashCommandBuilder, ButtonBuilder, ButtonStyle } = require('discord.js');
+const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('An test command'),
 	async execute(interaction) {
-		const btns = interaction.client.components.createButton([{ id: 'test' }]);
+		const btns = interaction.client.components.createButton([{ id: 'test', label: 'penis' }]);
 
 		const row = interaction.client.components.createRow();
 
