@@ -14,13 +14,19 @@ function createRow(components) {
 		.setDisabled(true)
 		.setCustomId('defaultButton')
 		.setLabel('discord.js docs')
+		.setStyle(ButtonStyle.Success);
+
+	// Default link button (temp)
+	const defaultLinkButton = new ButtonBuilder()
+		.setDisabled(true)
+		.setLabel('discord.js docs')
 		.setURL('https://discord.js.org')
 		.setStyle(ButtonStyle.Link);
 
 	// Check if components are empty
 	!components.length == 0? components.map(component => {
 		row.addComponents(component);
-	}): row.addComponents(defaultButton);
+	}): row.addComponents([defaultButton, defaultLinkButton]);
 
 	// Return our row
 	return row;
