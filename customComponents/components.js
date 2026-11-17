@@ -43,9 +43,15 @@ function createButton(buttons) {
 
 	// Create our custom buttons
 	buttons.forEach(button => {
-		// Custom object keys
+		// Custom button data
 		const id = button.id || crypto.randomUUID();
-		const label = button.label || 'No label button❓️';
+		let label = button.label || 'No label button❓️';
+
+		// Custom object keys
+		if (button.id == undefined) label = 'No id button❓️';
+		if (button.id == undefined && button.label == undefined || button.label == '') {
+			label = 'No label and id button❓️'
+		};
 
 		// Finish button
 		const finishedButton = new ButtonBuilder()
