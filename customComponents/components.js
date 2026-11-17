@@ -19,7 +19,9 @@ function createRow(components) {
 	const row = new ActionRowBuilder();
 
 	// Check if components are an empty array or undefined
-	if (components.length == 0 || components == undefined) row.addComponents([defaultButton, defaultLinkButton]);
+	if (components == undefined) return row.addComponents([defaultButton, defaultLinkButton]);
+
+	if (components.length == 0) row.addComponents([defaultButton, defaultLinkButton]);
 
 	// Return our row
 	return row;

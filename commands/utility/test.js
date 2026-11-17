@@ -6,7 +6,7 @@ module.exports = {
 	async execute(interaction) {
 		// let btn = interaction.client.components.createButton();
 
-	    let row = interaction.client.components.createRow();
+	    let row = interaction.client.components.createRow([]);
 
 	    await interaction.reply({
 	    	content: '**Everything ok**',
