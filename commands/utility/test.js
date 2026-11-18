@@ -4,9 +4,13 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('Test command'),
 	async execute(interaction) {
+		// Create our row
+		const row = interaction.client.components.createRow([{}]);
+
 		// Response
 	    await interaction.reply({
 	    	content: '⚜️',
+	    	components: [row]
 	    });
 	}
 };
