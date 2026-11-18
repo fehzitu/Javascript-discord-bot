@@ -1,6 +1,6 @@
 const { ActionRowBuilder, ButtonBuilder, ButtonStyle } = require('discord.js');
 
-// Row components must be an non empty array
+// Row components must be an array, empty or not
 function createRow(components) {
 	// Create our row
 	const row = new ActionRowBuilder();
@@ -20,7 +20,39 @@ function createRow(components) {
 
 // Buttons must be an array of button option, each object will be an button
 function createButton(buttons) {
-	console.log(buttons);
+	// Create our default row
+	const defaultButton = new ButtonBuilder()
+	.setLabel('Join my server')
+	.setURL('https://discord.gg/nQcVgTe8zQ')
+	.setStyle(ButtonStyle.Link);
+
+	// Check buttons
+	if (buttons == undefined || buttons.length == 0) return defaultButton;
+
+	// Save our custom buttons
+	const customButtons = [];
+
+	// Customize all buttons
+	buttons.forEach(button => {
+		// Buttons detail
+		let label = button.label || 'No label button❓️';
+		let id = button.id || crypto.randomUUID();
+
+		// Check if are an empty object
+		if (!button.label && !button.id) label = 'No label and id button❓️';
+
+		// Final button
+		const finalButton = new ButtonBuilder()
+		.setLabel(label)
+		.setCustomId(id)
+		.setStyle(ButtonStyle.Secondary);
+
+		// Create oue button
+		customButtons.push(finalButton);
+	});
+
+	// Return our custom buttons
+	return customButtons;
 };
 
 module.exports = {
