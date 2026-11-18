@@ -59,9 +59,6 @@ function createButton(buttons) {
 		.setLabel(label)
 		.setStyle(ButtonStyle.Secondary);
 
-		// Link button
-		if (button.url) finishedButton.setURL(button.url).setStyle(ButtonStyle.Link);
-
 		// Send button
 		customButtons.push(finishedButton);
 	});

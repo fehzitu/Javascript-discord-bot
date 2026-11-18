@@ -5,7 +5,7 @@ module.exports = {
 	data: new SlashCommandBuilder().setName('version').setDescription('Show api version'),
 	async execute(interaction) {
 		// Button row
-		const row = interaction.client.components.createButtonRow({ url: 'https://discord.gg/nQcVgTe8zQ' });
+		const row = interaction.client.components.createButtonRow();
 
 		// Response
 	    await interaction.reply({
