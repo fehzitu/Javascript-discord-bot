@@ -5,7 +5,7 @@ module.exports = {
 	data: new SlashCommandBuilder().setName('test').setDescription('Test command'),
 	async execute(interaction) {
 		// Create our row
-		const row = interaction.client.components.createRow([{id: '12iwifjejdc3'}, {label: 'label'}, {}]);
+		const row = interaction.client.components.createButtonRow([{id: '12iwifjejdc3'}, {label: 'label'}, {}]);
 
 		// Response
 	    await interaction.reply({

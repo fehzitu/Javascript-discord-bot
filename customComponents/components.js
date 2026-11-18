@@ -1,7 +1,7 @@
 const { ActionRowBuilder, ButtonBuilder, ButtonStyle } = require('discord.js');
 
 // Row components must be an array, empty or not
-function createRow(components) {
+function createButtonRow(components) {
 	// Create our row
 	const row = new ActionRowBuilder();
 
@@ -56,6 +56,6 @@ function createButton(buttons) {
 };
 
 module.exports = {
-    createRow,
+    createButtonRow,
     createButton
 };
