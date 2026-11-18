@@ -9,7 +9,7 @@ module.exports = {
 
 		// Response
 	    await interaction.reply({
-	    	content: '**Agatha Api v0.0.1 ⚜️**',
+	    	content: '**Agatha Api** ``v0.0.1`` ⚜️',
 	    	components: row
 	    });
 	}
