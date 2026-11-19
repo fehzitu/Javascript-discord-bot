@@ -65,10 +65,10 @@ function createButton(buttons) {
 function createEmbed() {
 	// Create our embed
 	const defaultEmbed = new EmbedBuilder()
-	.setColor(0x0099ff)
-	.setTitle('Some title')
-	.setURL('https://discord.js.org/')
-	.setAuthor({ name: 'Some name', iconURL: 'https://i.imgur.com/AfFp7pu.png', url: 'https://discord.js.org' })
+	.setColor('Random')
+	.setTitle('Titulo aqui')
+	.setURL('https://discord.gg/nQcVgTe8zQ')
+	.setAuthor({ name: '<- Click here', iconURL: 'https://i.imgur.com/AfFp7pu.png', url: 'https://discord.gg/nQcVgTe8zQ' })
 	.setDescription('Some description here')
 	.setThumbnail('https://i.imgur.com/AfFp7pu.png')
 	.addFields([{
