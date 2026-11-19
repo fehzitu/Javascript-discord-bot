@@ -13,10 +13,14 @@ module.exports = {
 		// Add components to our row
 		row.addComponents(button);
 
+		// Create our embed
+		const embed = interaction.client.components.createEmbed();
+
 		// Response
 	    await interaction.reply({
 	    	content: 'This is a test command ⚜️',
-	    	components: [row]
+	    	components: [row],
+	    	embeds: [embed]
 	    });
 	}
 };

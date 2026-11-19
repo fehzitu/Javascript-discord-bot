@@ -62,8 +62,31 @@ function createButton(buttons) {
 	return customButtons;
 };
 
+function createEmbed() {
+	// Create our embed
+	const defaultEmbed = new EmbedBuilder()
+	.setColor(0x0099ff)
+	.setTitle('Some title')
+	.setURL('https://discord.js.org/')
+	.setAuthor({ name: 'Some name', iconURL: 'https://i.imgur.com/AfFp7pu.png', url: 'https://discord.js.org' })
+	.setDescription('Some description here')
+	.setThumbnail('https://i.imgur.com/AfFp7pu.png')
+	.addFields([{
+		name: 'Regular field title', value: 'Some value here'
+	}])
+	.setImage('https://i.imgur.com/AfFp7pu.png')
+	.setTimestamp()
+	.setFooter({
+		text: 'Some footer text here', iconURL: 'https://i.imgur.com/AfFp7pu.png'
+	});
+
+	// Return our embed
+	return defaultEmbed;
+};
+
 module.exports = {
 	createEmptyRow,
     createButtonRow,
-    createButton
+    createButton,
+    createEmbed
 };
