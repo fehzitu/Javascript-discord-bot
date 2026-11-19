@@ -37,6 +37,7 @@ function createButton(buttons) {
 		// Buttons detail
 		let label = button.label || 'No label button❓️';
 		let id = button.id || crypto.randomUUID();
+		if (!button.id) label = 'No id button❓️'
 
 		// Check if are an empty object
 		if (!button.label && !button.id) label = 'No label and id button❓️';
