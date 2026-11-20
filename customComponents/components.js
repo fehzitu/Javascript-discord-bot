@@ -79,7 +79,7 @@ function createEmbed() {
 		name: '**If you want to help me grow, please contact our server administrators**',
 		value: '[**Join by clicking here**](https://discord.gg/nQcVgTe8zQ)'
 	}])
-	.setImage('https://cdn.discordapp.com/banners/1558343046934827042/07c0d48a3a296ffad55a5dea45c1b6d5.webp?size=2048')
+	.setImage('https://cdn.discordapp.com/banners/1558343046934827042/1cf21ba9bcc0062f73883005c0e0052d.webp?size=2048')
 	.setTimestamp()
 	.setFooter({
 		text: 'Updated',
