@@ -19,13 +19,19 @@ module.exports = {
 	    });
 
 		// Get message resource from interaction response
-		const { message } = response.resource;
+		const message = response.resource.message;
 
 	    // Add reactions to message
-	    message.react('❤️');
-	    //message.react('👑');
-	    //message.react('✨');
-	    //message.react('🪐');
-	    //message.react('💫');
+	    if (interaction.inGuild() || interaction.context !== 2) {
+		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('❤️')}/@me`);
+
+		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('👑')}/@me`);
+
+		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('✨')}/@me`);
+
+		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('🪐')}/@me`);
+
+		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('💫')}/@me`);
+	    };
 	}
 };

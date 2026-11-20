@@ -24,11 +24,10 @@ module.exports = {
 	    	withResponse: true
 	    });
 
+	    // Get message
+	    const message = res.resource.message;
+
 	    // Test
-	    res.resource.message.react('❤️');
-	    res.resource.message.react('👑');
-	    res.resource.message.react('✨');
-	    res.resource.message.react('🪐');
-	    res.resource.message.react('💫');
+	    if (interaction.inGuild() || interaction.context !== 2) await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('🔮')}/@me`);
 	}
 };
