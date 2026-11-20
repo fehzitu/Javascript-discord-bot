@@ -17,10 +17,18 @@ module.exports = {
 		const embed = interaction.client.components.createEmbed();
 
 		// Response
-	    await interaction.reply({
+	    const res = await interaction.reply({
 	    	content: 'This is a test command ⚜️',
 	    	components: [row],
-	    	embeds: [embed]
+	    	embeds: [embed],
+	    	withResponse: true
 	    });
+
+	    // Test
+	    res.resource.message.react('❤️');
+	    res.resource.message.react('👑');
+	    res.resource.message.react('✨');
+	    res.resource.message.react('🪐');
+	    res.resource.message.react('💫');
 	}
 };

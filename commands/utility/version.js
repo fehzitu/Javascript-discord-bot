@@ -11,9 +11,21 @@ module.exports = {
 		const row = interaction.client.components.createButtonRow();
 
 		// Response
-	    await interaction.reply({
+	    const response = await interaction.reply({
 	    	embeds: [embed],
-	    	components: [row]
+	    	components: [row],
+	    	// withResponse is a param to add reacrions
+	    	withResponse: true
 	    });
+
+		// Get message resource from interaction response
+		const { message } = response.resource;
+
+	    // Add reactions to message
+	    message.react('❤️');
+	    //message.react('👑');
+	    //message.react('✨');
+	    //message.react('🪐');
+	    //message.react('💫');
 	}
 };
