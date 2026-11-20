@@ -80,7 +80,7 @@ function createEmbed() {
 	.setTitle('Add me to your server!')
 	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
 	.setThumbnail('https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048')
-	.setDescription('**Maybe I can help you and you can help me**')
+	.setDescription('**Maybe i can help you and you can help me**')
 	.addFields([{
 		name: '**If you want to help me grow, please contact our server administrators**',
 		value: '[**Join by clicking on button**](https://discord.gg/nQcVgTe8zQ)'
