@@ -4,14 +4,10 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('Test command'),
 	async execute(interaction) {
-		// Create our button
-		const button = interaction.client.components.createButton();
-
 		// Create our row
-		const row = interaction.client.components.createEmptyRow();
-		
-		// Add components to our row
-		row.addComponents(button);
+		const row = interaction.client.components.createButtonRow([{
+			id:'Testing', label: 'Testing',
+		}]);
 
 		// Create our embed
 		const embed = interaction.client.components.createEmbed();
