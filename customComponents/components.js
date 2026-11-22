@@ -42,7 +42,7 @@ function createButton(buttons) {
 	buttons.forEach(button => {
 		// Buttons detail
 		let label = button.label || 'No label button❓️';
-		let id = button.id || crypto.randomUUID();
+		const id = button.id || crypto.randomUUID();
 		if (!button.id) label = 'No id button❓️'
 
 		// Check if are an empty object
@@ -87,16 +87,16 @@ function createEmbed(embed) {
 	});
 
 	// Check embed
-	if (embed == undefined || embed.length == 0) return [defaultEmbed];
+	if (embed == undefined || embed.length == 0) return defaultEmbed;
 
 	// Embed details
 	const title = embed[0].title || 'No title embed❓️';
-	const description = embed[0].description || 'No description embed❓️';
+	const desc = embed[0].desc || 'No description embed❓️';
 
 	// Save our custom embed
 	const customEmbed = new EmbedBuilder()
 	.setTitle(title)
-	.setDescription(description)
+	.setDescription(desc)
 	.setTimestamp()
 	.setFooter({
 		text: 'Updated',

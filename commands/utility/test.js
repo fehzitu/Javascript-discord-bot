@@ -11,8 +11,7 @@ module.exports = {
 
 		// Create our embed
 		const embed = interaction.client.components.createEmbed([{
-			title: 'testing',
-			description: 'desc. test'
+			title: 'testing', desc: 'testing desc'
 		}]);
 
 		// Response
