@@ -1,0 +1,41 @@
+const { ButtonBuilder, ButtonStyle } = require('discord.js');
+
+// Buttons must be an array of button option, each object will be an button
+function createButton(buttons) {
+	// Add Agatha button
+	const agathaButton = new ButtonBuilder()
+	.setLabel('Add me')
+	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
+	.setStyle(ButtonStyle.Link);
+
+	// Check buttons
+	if (buttons == undefined || buttons.length == 0) return [agathaButton];
+
+	// Save our custom buttons
+	const customButtons = [];
+
+	// Customize all buttons
+	buttons.forEach(button => {
+		// Buttons detail
+		let label = button.label || 'No label button❓️';
+		const id = button.id || crypto.randomUUID();
+		if (!button.id) label = 'No id button❓️'
+
+		// Check if are an empty object
+		if (!button.label && !button.id) label = 'No label and id button❓️';
+
+		// Final button
+		const finalButton = new ButtonBuilder()
+		.setLabel(label)
+		.setCustomId(id)
+		.setStyle(ButtonStyle.Secondary);
+
+		// Create our button
+		customButtons.push(finalButton);
+	});
+
+	// Return our custom buttons
+	return customButtons;
+};
+
+module.exports = { createButton };
