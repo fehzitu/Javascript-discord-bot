@@ -77,7 +77,7 @@ function createEmbed() {
 	.setDescription('**Maybe i can help you and you can help me**')
 	.addFields([{
 		name: '**If you want to help me grow, please contact my administrators**',
-		value: '[**b3LL / Kary**](https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048)'
+		value: '[**b3LL / Kary**](https://discord.com/oauth2/authorize?client_id=1558343046934827042)'
 	}])
 	.setImage('https://cdn.discordapp.com/banners/1558343046934827042/1cf21ba9bcc0062f73883005c0e0052d.webp?size=2048')
 	.setTimestamp()
