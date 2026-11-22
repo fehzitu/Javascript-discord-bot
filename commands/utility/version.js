@@ -23,7 +23,7 @@ module.exports = {
 
 	    // Add reactions to message
 	    if (interaction.inGuild() || interaction.context !== 2) {
-		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('❤️')}/@me`);
+	    	await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('❤️')}/@me`);
 
 		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('👑')}/@me`);
 

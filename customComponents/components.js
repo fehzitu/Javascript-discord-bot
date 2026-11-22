@@ -32,14 +32,8 @@ function createButton(buttons) {
 	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
 	.setStyle(ButtonStyle.Link);
 
-	// Join server button
-	const serverButton = new ButtonBuilder()
-	.setLabel('Join my server')
-	.setURL('https://discord.gg/nQcVgTe8zQ')
-	.setStyle(ButtonStyle.Link);
-
 	// Check buttons
-	if (buttons == undefined || buttons.length == 0) return [agathaButton, serverButton];
+	if (buttons == undefined || buttons.length == 0) return [agathaButton];
 
 	// Save our custom buttons
 	const customButtons = [];
@@ -82,8 +76,8 @@ function createEmbed() {
 	.setThumbnail('https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048')
 	.setDescription('**Maybe i can help you and you can help me**')
 	.addFields([{
-		name: '**If you want to help me grow, please contact our server administrators**',
-		value: '[**Join by clicking on button**](https://discord.gg/nQcVgTe8zQ)'
+		name: '**If you want to help me grow, please contact my administrators**',
+		value: '[**b3LL / Kary**](https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048)'
 	}])
 	.setImage('https://cdn.discordapp.com/banners/1558343046934827042/1cf21ba9bcc0062f73883005c0e0052d.webp?size=2048')
 	.setTimestamp()
