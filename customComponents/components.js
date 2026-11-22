@@ -62,6 +62,7 @@ function createButton(buttons) {
 	return customButtons;
 };
 
+// This param must be an object
 function createEmbed(embed) {
 	// Create our embed
 	const defaultEmbed = new EmbedBuilder()
