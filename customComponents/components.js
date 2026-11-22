@@ -54,7 +54,7 @@ function createButton(buttons) {
 		.setCustomId(id)
 		.setStyle(ButtonStyle.Secondary);
 
-		// Create oue button
+		// Create our button
 		customButtons.push(finalButton);
 	});
 
@@ -62,7 +62,7 @@ function createButton(buttons) {
 	return customButtons;
 };
 
-function createEmbed() {
+function createEmbed(embed) {
 	// Create our embed
 	const defaultEmbed = new EmbedBuilder()
 	.setColor('Random')
@@ -86,8 +86,25 @@ function createEmbed() {
 		iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048'
 	});
 
-	// Return our embed
-	return defaultEmbed;
+	// Check embed
+	if (embed == undefined || embed.length == 0) return [defaultEmbed];
+
+	// Embed details
+	const title = embed[0].title || 'No title embed❓️';
+	const description = embed[0].description || 'No description embed❓️';
+
+	// Save our custom embed
+	const customEmbed = new EmbedBuilder()
+	.setTitle(title)
+	.setDescription(description)
+	.setTimestamp()
+	.setFooter({
+		text: 'Updated',
+		iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048'
+	});
+
+	// Return our custom embed
+	return customEmbed;
 };
 
 module.exports = {

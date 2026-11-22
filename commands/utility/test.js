@@ -10,7 +10,10 @@ module.exports = {
 		}]);
 
 		// Create our embed
-		const embed = interaction.client.components.createEmbed();
+		const embed = interaction.client.components.createEmbed([{
+			title: 'testing',
+			description: 'desc. test'
+		}]);
 
 		// Response
 	    const res = await interaction.reply({
