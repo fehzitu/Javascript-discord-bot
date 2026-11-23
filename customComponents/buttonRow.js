@@ -1,4 +1,6 @@
 const { ActionRowBuilder } = require('discord.js');
+
+// Import our custom button
 const { createButton } = require('./button.js');
 
 // Row components must be an array, empty or not
