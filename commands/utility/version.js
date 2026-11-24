@@ -10,9 +10,6 @@ module.exports = {
 		// Default row
 		const row = interaction.client.components.createButtonRow();
 
-console.dir(row, { depth: null });
-console.dir(row.components.toJSON(), { depth: null });
-
 		// Response
 	    const response = await interaction.reply({
 	    	embeds: [embed],
