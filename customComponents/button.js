@@ -9,7 +9,10 @@ function createButton(buttons) {
 	.setStyle(ButtonStyle.Link);
 
 	// Check buttons
-	if (buttons == undefined || buttons.length == 0) return [agathaButton];
+	if (buttons == undefined || buttons.length == 0) return {
+		components: [agathaButton],
+		logics: {}
+	};
 
 	// Save our custom buttons
 	const components = [];
