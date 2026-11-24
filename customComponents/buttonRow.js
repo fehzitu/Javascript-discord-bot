@@ -4,21 +4,21 @@ const { ActionRowBuilder } = require('discord.js');
 const { createButton } = require('./button.js');
 
 // Row components must be an array, empty or not
-function createButtonRow(components) {
+function createButtonRow(buttons) {
 	// Create our row
 	const row = new ActionRowBuilder();
 
-	// Check components
-	if (components == undefined || components.length == 0) {
-		// Add components to our row
-		row.addComponents(createButton());
-
-		// Return our custom row
-		return row;
-	};
+	// Get final button
+	const finalButton = createButton(buttons);
 
 	// Return our custom row with custom components
-	return row.addComponents(createButton(components));
+	row.addComponents(finalButton.components);
+
+	// Return our buttons and logic
+	return {
+		components: row,
+		logics: finalButton.logics
+	};
 };
 
 module.exports = { createButtonRow };

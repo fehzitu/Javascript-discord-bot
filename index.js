@@ -13,6 +13,9 @@ const components = require('./customComponents/componentsRouter.js');
 // Set all custom components object
 client.components = components;
 
+// Buttons logic handler
+client.buttonHandlers = new Map();
+
 // Use Js collections to save all commands as a list
 client.commands = new Collection();
 

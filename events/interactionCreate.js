@@ -68,26 +68,25 @@ module.exports = {
 	    		};
 	    	};
 	    } else if (interaction.isButton()) {
+	    	// Get button logic
+	    	const logic = interaction.client.buttonHandlers.get(interaction.customId);
+
+	    	if (!logic) return;
+
 	    	// Button handler
 	    	try {
-	    		console.log(interaction.user.globalName, `clicked: ${interaction.customId}`);
-
-	    		await interaction.reply({
-	    				content: 'You clicked this button!',
-	    				flags: MessageFlags.Ephemeral,
-	    			});
+	    		await logic(interaction);
 	    	} catch (error) {
 	    		console.error(error);
-
 	    		if (interaction.replied || interaction.deferred) {
 	    			await interaction.followUp({
-	    				content: 'There was an error while executing this command!',
-	    				flags: MessageFlags.Ephemeral,
+	    				content: 'There was an error while executing this button!',
+	    				flags: MessageFlags.Ephemeral
 	    			});
 	    		} else {
 	    			await interaction.reply({
-	    				content: 'There was an error while executing this command!',
-	    				flags: MessageFlags.Ephemeral,
+	    				content: 'There was an error while executing this button!',
+	    				flags: MessageFlags.Ephemeral
 	    			});
 	    		};
 	    	};

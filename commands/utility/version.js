@@ -13,7 +13,7 @@ module.exports = {
 		// Response
 	    const response = await interaction.reply({
 	    	embeds: [embed],
-	    	components: [row],
+	    	components: [row.components],
 	    	// withResponse is a param to add reacrions
 	    	withResponse: true
 	    });

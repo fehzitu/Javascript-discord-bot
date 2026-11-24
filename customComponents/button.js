@@ -12,7 +12,8 @@ function createButton(buttons) {
 	if (buttons == undefined || buttons.length == 0) return [agathaButton];
 
 	// Save our custom buttons
-	const customButtons = [];
+	const components = [];
+    const logics = {};
 
 	// Customize all buttons
 	buttons.forEach(button => {
@@ -30,12 +31,17 @@ function createButton(buttons) {
 		.setCustomId(id)
 		.setStyle(ButtonStyle.Secondary);
 
+       // Store logic
+        if (typeof button.logic == 'function') {
+            logics[id] = button.logic;
+        };
+
 		// Create our button
-		customButtons.push(finalButton);
+		components.push(finalButton);
 	});
 
 	// Return our custom buttons
-	return customButtons;
+	return { components, logics };
 };
 
 module.exports = { createButton };
