@@ -4,28 +4,14 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('Test command'),
 	async execute(interaction) {
-		// Create our row
-		const row = interaction.client.components.createButtonRow([{
-			id:'Testing', label: 'Testing',
-		}]);
+		const endpoint = 1;
+		const apiRes = await fetch(`https://pokeapi.co/api/v2/pokemon/1`);
 
-		// Create our embed
-		const embed = interaction.client.components.createEmbed([{
-			title: 'testing', desc: 'testing desc'
-		}]);
+		console.log(apiRes);
 
 		// Response
 	    const res = await interaction.reply({
-	    	content: 'This is a test command ⚜️',
-	    	components: [row],
-	    	embeds: [embed],
-	    	withResponse: true
+	    	content: 'This is a test command ⚜️'
 	    });
-
-	    // Get message
-	    const message = res.resource.message;
-
-	    // Test
-	    if (interaction.inGuild() || interaction.context !== 2) await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('🔮')}/@me`);
 	}
 };

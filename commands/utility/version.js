@@ -19,7 +19,7 @@ module.exports = {
 	    });
 
 		// Get message resource from interaction response
-		const message = response.resource.message;
+		const message = await response.resource.message;
 
 	    // Add reactions to message
 	    if (interaction.inGuild() || interaction.context !== 2) {
