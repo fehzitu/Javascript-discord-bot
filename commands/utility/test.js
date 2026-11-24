@@ -9,9 +9,23 @@ module.exports = {
 
 		console.log(apiRes);
 
+		const buttons = interaction.client.components.createButtonRow([{
+			id: 'click',
+			label: 'click me',
+			logic: async (interaction) => {
+				await interaction.reply('Clicado!');
+			}
+		}]);
+
+		// Register button logics
+		for (const [id, logic] of Object.entries(buttons.logics)) {
+		    interaction.client.buttonHandlers.set(id, logic);
+		};
+
 		// Response
 	    const res = await interaction.reply({
-	    	content: 'This is a test command ⚜️'
+	    	content: 'This is a test command ⚜️',
+	    	components: [buttons.components]
 	    });
 	}
 };
