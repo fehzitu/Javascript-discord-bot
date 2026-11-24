@@ -8,7 +8,7 @@ const { token } = require('./config.json');
 const client = new Client({intents: Object.values(GatewayIntentBits)});
 
 // Importing all custom components
-const components = require('./customComponents/components.js');
+const components = require('./customComponents/componentsRouter.js');
 
 // Set all custom components object
 client.components = components;
