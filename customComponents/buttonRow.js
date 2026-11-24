@@ -11,8 +11,13 @@ function createButtonRow(buttons) {
 	// Get final button
 	const finalButton = createButton(buttons);
 
-	// Return our custom row with custom components
+	// Set custom components on rows
 	row.addComponents(finalButton.components);
+
+	// Register button logics
+	for (const [id, logic] of Object.entries(finalButton.logics)) {
+		client.buttonHandlers.set(id, logic);
+	};
 
 	// Return our buttons and logic
 	return {

@@ -17,11 +17,6 @@ module.exports = {
 			}
 		}]);
 
-		// Register button logics
-		for (const [id, logic] of Object.entries(buttons.logics)) {
-		    interaction.client.buttonHandlers.set(id, logic);
-		};
-
 		// Response
 	    const res = await interaction.reply({
 	    	content: 'This is a test command ⚜️',
