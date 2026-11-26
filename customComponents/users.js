@@ -201,5 +201,3 @@ const users = [
   { email: 'blockknight199@gmail.com', password: 'EnderKnight582' },
   { email: 'survivalninja200@gmail.com', password: 'PixelNinja193' }
 ];
-
-module.exports = { users };
