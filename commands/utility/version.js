@@ -2,7 +2,7 @@ const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
     cooldown: 5,
-	data: new SlashCommandBuilder().setName('version').setDescription('Show api version'),
+	data: new SlashCommandBuilder().setName('version').setDescription('Show api version and information'),
 	async execute(interaction) {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed();

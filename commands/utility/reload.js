@@ -6,7 +6,7 @@ module.exports = {
     // On data we add our command settings
 	data: new SlashCommandBuilder()
 		.setName('reload')
-		.setDescription('Reloads a command.')
+		.setDescription('Reloads a command')
 		.addStringOption((option) => option.setName('command').setDescription('Select a command to reload').setRequired(true)),
 	async execute(interaction) {
 	    // Check to only adm use this command
