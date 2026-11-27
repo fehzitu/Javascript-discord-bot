@@ -10,7 +10,7 @@ folders.forEach(item => {
 	if (fs.existsSync(item) && fs.statSync(item).isDirectory()) {
 		console.log(`Folder "${item}" exists`);
 	} else {
-		console.log(`Missing ${item} folder, creating one`);
+		console.log(`Missing "${item}", creating a new one`);
 
 		// Create folder
 		fs.mkdirSync(item, { recursive: true });
