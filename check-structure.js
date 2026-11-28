@@ -19,5 +19,3 @@ folders.forEach(folder => {
 		fs.mkdirSync(folder, { recursive: true });
 	};
 });
-
-console.log('');
