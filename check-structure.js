@@ -5,18 +5,18 @@ const fs = require('node:fs');
 const folders = ['events', 'commands'];
 
 // Execute some functions for all folders
-folders.forEach(item => {
+folders.forEach(folder => {
 	// Check log
-	console.log(`Checking "${item}" folder status`);
+	console.log(`Checking "${folder}" folder status`);
 
 	// Check if folders exists
-	if (fs.existsSync(item) && fs.statSync(item).isDirectory()) {
-		console.log(`Folder "${item}" exists`);
+	if (fs.existsSync(folder) && fs.statSync(folder).isDirectory()) {
+		console.log(`Folder "${folder}" exists`);
 	} else {
-		console.log(`Missing "${item}", creating one\nFolder "${item}" created`);
+		console.log(`Missing "${folder}", creating one\nFolder "${folder}" created`);
 
 		// Create folder
-		fs.mkdirSync(item, { recursive: true });
+		fs.mkdirSync(folder, { recursive: true });
 	};
 });
 

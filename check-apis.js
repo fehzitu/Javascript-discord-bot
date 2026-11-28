@@ -1,10 +1,10 @@
 // Our apis
-const apis = ['Pokemon V2'];
+const apis = [{ name: 'Pokemon V2', key: ''}];
 
 // Execute some functions for all apis
-apis.forEach(item => {
+apis.forEach(api => {
 	// Check log
-	console.log(`Checking "${item}" api status`);
+	console.log(`Checking "${api.name}" api status`);
 });
 
 console.log('');
