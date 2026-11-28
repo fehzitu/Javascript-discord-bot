@@ -12,7 +12,7 @@ async function getApiData(apis) {
 		const apiRes = await fetch(api.key);
 	
 		// Check api response
-		await apiRes.status == 200 && await apiRes.ok? console.log(`${api.name} is online and responding`): console.log(`${api.name} isn't responding`);
+		await apiRes.status == 200 && await apiRes.ok? console.log(`"${api.name}" is online and responding`): console.log(`"${api.name}" isn't responding`);
 	});
 };
 
