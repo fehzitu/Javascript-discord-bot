@@ -4,7 +4,7 @@
   "description": "> Official bot of the my Discord server.   > Built to apply and improve JavaScript skills using Node.js and Discord.js.",
   "main": "index.js",
   "scripts": {
-    "start": "node check-structure.js && node deploy-commands.js && node ."
+    "start": "node check-apis.js && node check-structure.js && node deploy-commands.js && node ."
   },
   "repository": {
     "type": "git",
