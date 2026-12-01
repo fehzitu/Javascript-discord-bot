@@ -3,7 +3,7 @@ const buttonRow = require('./buttonRow.js');
 const button = require('./button.js');
 const embed = require('./embed.js');
 
-function createComponents(client) {
+function componentsRouter(client) {
 	return Object.assign({}, emptyRow, {
 		createButtonRow: buttonRow.createButtonRow(client)
 	}, button, embed);

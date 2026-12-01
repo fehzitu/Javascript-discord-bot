@@ -8,18 +8,17 @@ const { token } = require('./config.json');
 const client = new Client({intents: Object.values(GatewayIntentBits)});
 
 // Importing all custom components
-const { createComponents } = require('./customComponents/componentsRouter.js');
+const { componentsRouter } = require('./customComponents/schemas/componentsRouter.js');
+const { pokemonStructure } = require('./customComponents/schemas/pokemonStructure.js');
 
 // Buttons logic handler
 client.buttonHandlers = new Map();
 
 // Set all custom components object
-client.components = createComponents(client);
+client.components = componentsRouter(client);
 
 // Pokemon profiles
-client.pokemon = {
-	profiles: []
-};
+client.pokemon = pokemonStructure();
 
 // Use Js collections to save all commands as a list
 client.commands = new Collection();
