@@ -16,6 +16,11 @@ client.buttonHandlers = new Map();
 // Set all custom components object
 client.components = createComponents(client);
 
+// Pokemon profiles
+client.pokemon = {
+	profiles: []
+};
+
 // Use Js collections to save all commands as a list
 client.commands = new Collection();
 
