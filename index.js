@@ -18,7 +18,7 @@ client.buttonHandlers = new Map();
 client.components = componentsRouter(client);
 
 // Pokemon profiles
-client.pokemon = pokemonStructure();
+client.pokemon = pokemonStructure(client);
 
 // Use Js collections to save all commands as a list
 client.commands = new Collection();

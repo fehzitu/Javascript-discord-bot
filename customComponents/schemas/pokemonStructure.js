@@ -1,4 +1,4 @@
-function pokemonStructure() {
+function pokemonStructure(client) {
 	return Object.assign({}, { profiles: [] });
 };
 
