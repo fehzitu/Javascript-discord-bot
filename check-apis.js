@@ -1,3 +1,4 @@
+/*
 // Our apis
 const apis = [{ name: 'Pokemon V2', key: 'https://pokeapi.co/api/v2/pokemon/1'}];
 
@@ -18,3 +19,6 @@ async function getApiData(apis) {
 
 // Execute
 getApiData(apis);
+*/
+
+console.log('Api check OFF for testing');

@@ -1,19 +1,19 @@
-function check(path) {
-	return console.log(path);
+function checkJson(path) {
+	return console.log('check');
 };
 
-function save(path) {
-	return console.log(path);
+function saveJson(data, path) {
+	return console.log('save');
 };
 
-function load(path) {
-	return console.log(path);
+function loadJson(path) {
+	return console.log('load');
 };
 
 const jsonHandler = {
-	check: check(),
-	save: save(),
-	load: load()
+	check: checkJson,
+	save: saveJson,
+	load: loadJson
 };
 
 module.exports = { jsonHandler };
