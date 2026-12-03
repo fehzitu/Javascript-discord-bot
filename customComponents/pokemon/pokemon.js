@@ -1,11 +1,11 @@
 // Pokedex main functions
-function getPokemonStatus(pokemon) {
+function getPokemonData(pokemon) {
 	console.log('get pokemon!');
 };
 
 // Create an full pokemon menu
 const pokemon = {
-	status: getPokemonStatus
+	status: getPokemonData
 };
 
 module.exports = { pokemon };
