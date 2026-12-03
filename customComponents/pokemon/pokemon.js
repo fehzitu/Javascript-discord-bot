@@ -1,6 +1,6 @@
 // Pokedex main functions
 function getPokemonData(pokemon) {
-	console.log('get pokemon!');
+	console.log('pokemon menu');
 };
 
 // Create an full pokemon menu
