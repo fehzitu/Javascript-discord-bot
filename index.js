@@ -7,17 +7,25 @@ const { token } = require('./config.json');
 // Create a new client instance with ALL discord intents
 const client = new Client({intents: Object.values(GatewayIntentBits)});
 
-// Importing all custom components
+// Importing all json files custom functions
+const { jsonHandler } = require('./customComponents/schemas/jsonHandler.js');
+
+// Importing all discord custom components
 const { componentsRouter } = require('./customComponents/schemas/componentsRouter.js');
+
+// Importing all pokemon schema components
 const { pokemonStructure } = require('./customComponents/schemas/pokemonStructure.js');
+
+// Set json custom functions on our bot
+client.jsonHandler = jsonHandler;
 
 // Buttons logic handler
 client.buttonHandlers = new Map();
 
-// Set all custom components object
+// Set all custom components on our client
 client.components = componentsRouter(client);
 
-// Pokemon profiles
+// Set all pokemon custom components on our client
 client.pokemon = pokemonStructure(client);
 
 // Use Js collections to save all commands as a list
