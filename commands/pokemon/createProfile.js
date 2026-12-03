@@ -5,6 +5,7 @@ module.exports = {
 	data: new SlashCommandBuilder().setName('create_pokemon_profile').setDescription('Create a profile to pokemon game'),
 	async execute(interaction) {
 		// Check profile using node fs
+		const fs = require('node:fs');
 		const path = require('node:path');
 		const filePath = path.join(__dirname, `../../pokemonDatabase/${interaction.user.id}.json`);
 
