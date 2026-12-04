@@ -41,10 +41,28 @@ function createModal(client) {
 		.setLabel('Say anything:')
 		.setStyle(TextInputStyle.Short)
 		.setRequired(true);
+		
+		// Check modal labels
+		if (modal.fields && modal.fields.length >= 1) {
+			let tempComponents = [];
 
-		// Adding modal components
-		finalModal.addComponents(new ActionRowBuilder()
-		.addComponents(customInput));
+			// Adding dynamic itens to label
+			modal.fields.forEach((field, index) => {
+				tempComponents.push(new ActionRowBuilder()
+				.addComponents(new TextInputBuilder()
+				.setCustomId(`${index + 1}`)
+				.setLabel(field)
+				.setStyle(TextInputStyle.Short)
+				.setRequired(true)));
+			});
+
+			// Adding modal components
+			finalModal.addComponents(tempComponents);
+		} else {
+			// Adding modal components
+			finalModal.addComponents(new ActionRowBuilder()
+			.addComponents(customInput));
+		};
 
 		// Return our custom modal
 		return finalModal;
