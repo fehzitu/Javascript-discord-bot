@@ -6,7 +6,7 @@ function createModal(client) {
 		// Default modal
 		const defaultModal = new ModalBuilder()
 		.setCustomId('defaultModal')
-		.setTitle(`💜 Agatha.gg: ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users!`);
+		.setTitle(`Agatha.gg ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users ✨️`);
 	
 		// Minimal modal requirements
 		const input = new TextInputBuilder()

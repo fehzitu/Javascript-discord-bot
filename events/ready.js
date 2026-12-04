@@ -6,7 +6,7 @@ module.exports = {
     once: true,
     execute(client) {
     	// Creating a custom activity
-    	client.user.setActivity(`👀 Watching ${client.guilds.cache.size} servers\n🎮 Playing with ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users\n💜 Agatha.gg`, {
+    	client.user.setActivity(`Watching ${client.guilds.cache.size} servers 👀\nPlaying with ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users 🎮\nAgatha.gg 💜`, {
             type: ActivityType.Watching
         });
 
