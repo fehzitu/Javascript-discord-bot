@@ -97,6 +97,10 @@ module.exports = {
 	    	// Modal handler
 	    	try {
 	    		// Check modal id
+	    		if (interaction.customId == 'noId') await interaction.reply({
+	    			content: 'This modal have any usable "id" ❓️',
+	    			flags: MessageFlags.Ephemeral
+	    		});
 	    		if (interaction.customId == 'defaultModal') await interaction.reply({
 	    			content: 'What you said was sent to Agatha 👍',
 	    			flags: MessageFlags.Ephemeral

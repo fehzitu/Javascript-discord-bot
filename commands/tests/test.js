@@ -5,7 +5,7 @@ module.exports = {
 	data: new SlashCommandBuilder().setName('test').setDescription('Just a test command'),
 	async execute(interaction) {
 		// Create our default embed
-		const modal = interaction.client.components.createModal();
+		const modal = interaction.client.components.createModal({});
 
 		// Response
 		await interaction.showModal(modal);
