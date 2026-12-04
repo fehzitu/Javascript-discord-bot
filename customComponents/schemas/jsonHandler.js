@@ -23,12 +23,34 @@ function save(type, file, data) {
 	if (type == 'discord') filePath = path.join(__dirname, `../../database/${file}`);
 	if (type == 'pokemon') filePath = path.join(__dirname, `../../pokemonDatabase/${file}`);
 
+	// Check for errors
+	if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) return;
+
 	// Create file
 	fs.writeFileSync(filePath, JSON.stringify(data, null, 4));
 };
 
-function load(path) {
-	return console.log('load');
+function load(type, file) {
+	// Loaded data
+	let data;
+
+	// Dynamic file path
+	let filePath = path.join(__dirname, `../../database/${file}`);
+
+	// Check filepath type and load
+	if (type == 'discord') {
+		filePath = path.join(__dirname, `../../database/${file}`);
+
+		// Check if file exist
+		if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) data = require(`${filePath}`);
+	};
+
+	if (type == 'pokemon') {
+		filePath = path.join(__dirname, `../../pokemonDatabase/${file}`);
+
+		// Check if file exist
+		if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) data = require(`${filePath}`);
+	};
 };
 
 const jsonHandler = {
