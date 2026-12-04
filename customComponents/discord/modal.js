@@ -6,12 +6,12 @@ function createModal(client) {
 		// Default modal
 		const defaultModal = new ModalBuilder()
 		.setCustomId('defaultModal')
-		.setTitle(`👀 Watching ${client.guilds.cache.size} servers\n🎮 Playing with ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users\n💜 Agatha.gg`);
+		.setTitle(`💜 Agatha.gg: ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users!`);
 	
 		// Minimal modal requirements
 		const input = new TextInputBuilder()
 		    .setCustomId('defaultModalLabel')
-		    .setLabel('Say something here:')
+		    .setLabel('Say something to Agatha here:')
 		    .setStyle(TextInputStyle.Short)
 		    .setRequired(false);
 	
