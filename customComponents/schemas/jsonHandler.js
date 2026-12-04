@@ -1,19 +1,32 @@
-function checkJson(path) {
-	return console.log('check');
+// Node filesystem imports
+const fs = require('node:fs');
+const path = require('node:path');
+
+// Function to check if an folder or file exist
+function check(type, file) {
+	// Dynamic file path
+	let filePath;
+
+	// Check filepath type
+	if (type == 'discord') filePath = path.join(__dirname, `../../database/${file}`);
+	if (type == 'pokemon') filePath = path.join(__dirname, `../../pokemonDatabase/${file}`);
+
+	// Check if the file exists and if are an file
+	fs.existsSync(filePath) && fs.statSync(filePath).isFile()? true: false;
 };
 
-function saveJson(data, path) {
+function save(data, path) {
 	return console.log('save');
 };
 
-function loadJson(path) {
+function load(path) {
 	return console.log('load');
 };
 
 const jsonHandler = {
-	check: checkJson,
-	save: saveJson,
-	load: loadJson
+	check: check,
+	save: save,
+	load: load
 };
 
 module.exports = { jsonHandler };

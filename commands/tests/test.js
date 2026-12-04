@@ -4,7 +4,7 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('Just a test command'),
 	async execute(interaction) {
-		console.log(interaction.client.jsonHandler.check);
+		interaction.client.jsonHandler.check('discord', `${interaction.user.id}.json`);
 
 		// Response
 	    await interaction.reply({
