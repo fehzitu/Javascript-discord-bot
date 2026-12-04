@@ -23,17 +23,17 @@ function createModal(client) {
 		if (modal == undefined || modal.length == 0 || modal == {}) return defaultModal;
 
 		// Modal detail
-		let label = modal.label || 'No label modal❓️';
+		let title = modal.title || 'No title modal❓️';
 		const id = modal.id || 'noId';
 		if (!modal.id) label = 'No id modal❓️'
 
 		// Check if are an empty object
-		if (!modal.label && !modal.id) label = 'No label and id modal❓️';
+		if (!modal.title && !modal.id) title = 'No title and id modal❓️';
 
 		// Final modal
 		const finalModal = new ModalBuilder()
 		.setCustomId(id)
-		.setTitle(label);
+		.setTitle(title);
 
 		// Custom modal input
 		const customInput = new TextInputBuilder()
