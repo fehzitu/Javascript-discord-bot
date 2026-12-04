@@ -15,8 +15,16 @@ function check(type, file) {
 	fs.existsSync(filePath) && fs.statSync(filePath).isFile()? true: false;
 };
 
-function save(data, path) {
-	return console.log('save');
+function save(type, file, data) {
+	// Dynamic file path
+	let filePath;
+
+	// Check filepath type
+	if (type == 'discord') filePath = path.join(__dirname, `../../database/${file}`);
+	if (type == 'pokemon') filePath = path.join(__dirname, `../../pokemonDatabase/${file}`);
+
+	// Create file
+	fs.writeFileSync(filePath, JSON.stringify(data, null, 4));
 };
 
 function load(path) {
