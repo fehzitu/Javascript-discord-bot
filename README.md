@@ -23,10 +23,10 @@ This project focuses not only on features, but also on code quality, structure, 
 - Modular command & event architecture  
 
 ## 🧠 Current / Planned Features
-- [ ] Automatic logs
+- [x] Automatic logs
 - [ ] Persistent log
 - [x] Basic command handler
-- [ ] Event handler system
+- [x] Event handler system
 - [x] Slash commands
 - [ ] Fun commands
 - [ ] Leveling system
