@@ -68,7 +68,6 @@ module.exports = {
 4 Configure your bot token and id on .env:
 TOKEN=token_here
 CLIENT_ID=bot_id_here
-PREFIX=prefix_here
 
 5 Run:
 npm run start
