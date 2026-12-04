@@ -13,7 +13,7 @@ function createModal(client) {
 		    .setCustomId('defaultModalLabel')
 		    .setLabel('Say something to Agatha here:')
 		    .setStyle(TextInputStyle.Short)
-		    .setRequired(false);
+		    .setRequired(true);
 	
 		// Modal row
 		const row = new ActionRowBuilder()

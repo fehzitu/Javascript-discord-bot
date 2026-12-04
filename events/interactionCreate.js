@@ -71,11 +71,36 @@ module.exports = {
 	    	// Get button logic
 	    	const logic = interaction.client.buttonHandlers.get(interaction.customId);
 
-	    	if (!logic) return;
+	    	if (!logic) await interaction.reply({
+	    				content: 'This button dont have any logic!',
+	    				flags: MessageFlags.Ephemeral
+	    			});
 
 	    	// Button handler
 	    	try {
 	    		await logic(interaction);
+	    	} catch (error) {
+	    		console.error(error);
+	    		if (interaction.replied || interaction.deferred) {
+	    			await interaction.followUp({
+	    				content: 'There was an error while executing this button!',
+	    				flags: MessageFlags.Ephemeral
+	    			});
+	    		} else {
+	    			await interaction.reply({
+	    				content: 'There was an error while executing this button!',
+	    				flags: MessageFlags.Ephemeral
+	    			});
+	    		};
+	    	};
+	    } else if (interaction.isModalSubmit()) {
+	    	// Modal handler
+	    	try {
+	    		// Check modal id
+	    		if (interaction.customId == 'defaultModal') await interaction.reply({
+	    			content: 'What you said was sent to Agatha 👍',
+	    			flags: MessageFlags.Ephemeral
+	    		});
 	    	} catch (error) {
 	    		console.error(error);
 	    		if (interaction.replied || interaction.deferred) {
