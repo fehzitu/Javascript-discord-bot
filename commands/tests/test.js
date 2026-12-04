@@ -4,7 +4,7 @@ module.exports = {
     cooldown: 5,
 	data: new SlashCommandBuilder().setName('test').setDescription('Just a test command'),
 	async execute(interaction) {
-		console.log(interaction.client.jsonHandler);
+		console.log(interaction.client.jsonHandler.check);
 
 		// Response
 	    await interaction.reply({
