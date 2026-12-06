@@ -1,11 +1,11 @@
-// Pokedex main functions
-function getPokemonData(pokemon) {
+// Pokemon menu main functions
+function selectPokemon(pokemon) {
 	console.log('pokemon menu');
 };
 
 // Create an full pokemon menu
 const pokemon = {
-	status: getPokemonData
+	status: selectPokemon
 };
 
 module.exports = { pokemon };

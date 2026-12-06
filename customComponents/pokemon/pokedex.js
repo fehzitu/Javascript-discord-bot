@@ -1,4 +1,4 @@
-// Pokedex main functions
+// Pokedex system
 function getPokemon(pokemon) {
 	console.log('get pokemon on pokedex');
 };
