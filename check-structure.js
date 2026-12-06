@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 
 // Our default system folders
-const folders = ['events', 'commands'];
+const folders = ['database', 'pokemonDatabase', 'events', 'commands'];
 
 // Execute some functions for all folders
 folders.forEach(folder => {
