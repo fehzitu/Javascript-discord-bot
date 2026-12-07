@@ -25,7 +25,7 @@ function createModal(client) {
 		// Modal detail
 		let title = modal.title || 'No title modal❓️';
 		const id = modal.id || 'noId';
-		if (!modal.id) label = 'No id modal❓️'
+		if (!modal.id) title = 'No id modal❓️'
 
 		// Check if are an empty object
 		if (!modal.title && !modal.id) title = 'No title and id modal❓️';
@@ -48,11 +48,19 @@ function createModal(client) {
 
 			// Adding dynamic itens to label
 			modal.fields.forEach((field, index) => {
+				// Get custom input style
+				let style;
+				if (field.style == 'long') {
+					style = TextInputStyle.Long;
+				} else {
+					style = TextInputStyle.Short;
+				};
+
 				tempComponents.push(new ActionRowBuilder()
 				.addComponents(new TextInputBuilder()
-				.setCustomId(`${index + 1}:${field}`)
-				.setLabel(field)
-				.setStyle(TextInputStyle.Short)
+				.setCustomId(`${index + 1}:${field.label}`)
+				.setLabel(field.label)
+				.setStyle(style)
 				.setRequired(true)));
 			});
 
