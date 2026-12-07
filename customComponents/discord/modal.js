@@ -50,7 +50,7 @@ function createModal(client) {
 			modal.fields.forEach((field, index) => {
 				tempComponents.push(new ActionRowBuilder()
 				.addComponents(new TextInputBuilder()
-				.setCustomId(`${index + 1}`)
+				.setCustomId(`${index + 1}:${field}`)
 				.setLabel(field)
 				.setStyle(TextInputStyle.Short)
 				.setRequired(true)));
