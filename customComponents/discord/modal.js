@@ -49,18 +49,18 @@ function createModal(client) {
 			// Adding dynamic itens to label
 			modal.fields.forEach((field, index) => {
 				// Get custom input style
-				let style;
+				let inputStyle;
 				if (field.style == 'long') {
-					style = TextInputStyle.Long;
+					inputStyle = TextInputStyle.Paragraph;
 				} else {
-					style = TextInputStyle.Short;
+					inputStyle = TextInputStyle.Short;
 				};
 
 				tempComponents.push(new ActionRowBuilder()
 				.addComponents(new TextInputBuilder()
 				.setCustomId(`${index + 1}:${field.label}`)
 				.setLabel(field.label)
-				.setStyle(style)
+				.setStyle(inputStyle)
 				.setRequired(true)));
 			});
 
