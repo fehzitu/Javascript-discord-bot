@@ -11,10 +11,9 @@ module.exports = {
 
 		// First modal
 		const modal = interaction.client.components.createModal({
-			title: 'titulo foda',
+			// title: 'titulo foda',
 			// id: 'testemodal',
-			label: 'sla porra kjkkk',
-			fields: ['texto1', 'texto2']
+			fields: [{ label: 'text 1', style: 'long' }]
 		});
 
 		// Response
