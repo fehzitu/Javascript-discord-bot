@@ -5,15 +5,15 @@ module.exports = {
 	data: new SlashCommandBuilder().setName('create_character').setDescription('Create your pokemon character'),
 	async execute(interaction) {
 		// Create our default embed
-		if (interaction.client.jsonHandler.check('file', `pokemonDatabase/${interaction.user.id}.json`)) {
+		if (interaction.client.jsonHandler.check('pokemon', `${interaction.user.id}`)) {
 			console.log('has');
 		};
 
 		// First modal
 		const modal = interaction.client.components.createModal({
-			// title: 'titulo foda',
-			// id: 'testemodal',
-			fields: [{ label: 'text 1', style: 'long' }]
+			title: 'titulo foda',
+			id: '123',
+			fields: [{ label: 'Name' }, { label: 'text 1', placeholder: 'place test', style: 'long' }]
 		});
 
 		// Response
