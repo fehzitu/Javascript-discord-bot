@@ -60,6 +60,7 @@ function createModal(client) {
 				.addComponents(new TextInputBuilder()
 				.setCustomId(`${index + 1}:${field.label}`)
 				.setLabel(field.label)
+				.setPlaceholder(field.placeholder?? '')
 				.setStyle(inputStyle)
 				.setRequired(true)));
 			});
