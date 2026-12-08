@@ -14,10 +14,9 @@ module.exports = {
 			id: '123',
 			fields: [{ label: 'Name' }, { label: 'text 1', placeholder: 'place test', style: 'long' }],
 			logic: async (interaction) => {
-				const name = interaction.fields.getTextInputValue('1:Your name');
-				const about = interaction.fields.getTextInputValue('2:About you');
+				await console.log(interaction.fields)
 				await interaction.reply({
-					content: `Welcome, **${name}**!\n\nAbout you: ${about}`
+					content: `Everything ok`
 				});
 			}
 		});
