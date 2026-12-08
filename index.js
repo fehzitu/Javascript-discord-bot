@@ -22,6 +22,9 @@ client.jsonHandler = jsonHandler;
 // Buttons logic handler
 client.buttonHandlers = new Map();
 
+// Modals logic handler
+client.modalHandlers = new Map();
+
 // Set all custom components on our client
 client.components = componentsRouter(client);
 

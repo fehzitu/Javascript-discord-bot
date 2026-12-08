@@ -94,33 +94,45 @@ module.exports = {
 	    		};
 	    	};
 	    } else if (interaction.isModalSubmit()) {
-	    	// Modal handler
-	    	try {
-	    		// Check modal id
-	    		if (interaction.customId == 'noId') await interaction.reply({
-	    			content: 'This modal have any usable "id" ❓️',
-	    			flags: MessageFlags.Ephemeral
-	    		});
-	    		if (interaction.customId == 'defaultModal') await interaction.reply({
-	    			content: 'What you said was sent to Agatha 👍',
-	    			flags: MessageFlags.Ephemeral
-	    		});
+	    	// Get modal logic
+	    	const logic = interaction.client.modalHandlers.get(interaction.customId);
 
-	    		// Get modal interaction by any id
-	    	} catch (error) {
-	    		console.error(error);
-	    		if (interaction.replied || interaction.deferred) {
-	    			await interaction.followUp({
-	    				content: 'There was an error while executing this button!',
-	    				flags: MessageFlags.Ephemeral
-	    			});
-	    		} else {
-	    			await interaction.reply({
-	    				content: 'There was an error while executing this button!',
-	    				flags: MessageFlags.Ephemeral
-	    			});
-	    		};
-	    	};
+	    	// Default modal handler
+			if (interaction.customId === 'defaultModal') {
+				return interaction.reply({
+					content: 'What you said was sent to Agatha 👍',
+					flags: MessageFlags.Ephemeral
+				});
+			};
+		
+			// Check modal logic
+			if (!logic) {
+				return interaction.reply({
+					content: interaction.customId === 'noId'
+						? 'This modal does not have a usable "id" ❓️'
+						: 'This modal does not have any logic!',
+					flags: MessageFlags.Ephemeral
+				});
+			};
+		
+			// Modal handler
+			try {
+				await logic(interaction);
+			} catch (error) {
+				console.error(error);
+		
+				if (interaction.replied || interaction.deferred) {
+					await interaction.followUp({
+						content: 'There was an error while executing this modal!',
+						flags: MessageFlags.Ephemeral
+					});
+				} else {
+					await interaction.reply({
+						content: 'There was an error while executing this modal!',
+						flags: MessageFlags.Ephemeral
+					});
+				};
+			};
 	    };
 	}
 };
