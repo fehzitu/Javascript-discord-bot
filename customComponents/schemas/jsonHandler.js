@@ -8,20 +8,20 @@ function check(type, item) {
 	if (!type || !item) return console.log('Missing "type" or "path" on json checker');
 
 	// Path system type
-	if (type == 'discord') {
-		// Get item path
-		const filePath = path.join(__dirname, `../../database/${item}.json`);
+	if (type == 'file') {
+		// Get file path
+		const filePath = path.join(__dirname, `../../${item}.json`);
 
 		// Result
 		return fs.existsSync(filePath) && fs.statSync(filePath).isFile()? true: false;
-	} else if (type == 'pokemon') {
-		// Get item path
-		const filePath = path.join(__dirname, `../../pokemonDatabase/${item}.json`);
+	} else if (type == 'folder') {
+		// Get folder path
+		const filePath = path.join(__dirname, `../../${item}`);
 
 		// Result
-		return fs.existsSync(filePath) && fs.statSync(filePath).isFile()? true: false;
+		return fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()? true: false;
 	} else {
-		return console.log('Invalid type on json checker! Please use "discord" or "pokemon"');
+		return console.log('Invalid type on json checker! Please use "file" or "folder"');
 	};
 };
 

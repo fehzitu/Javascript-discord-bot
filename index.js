@@ -13,9 +13,6 @@ const { jsonHandler } = require('./customComponents/schemas/jsonHandler.js');
 // Importing all discord custom components
 const { componentsRouter } = require('./customComponents/schemas/componentsRouter.js');
 
-// Importing all pokemon schema components
-const { pokemonStructure } = require('./customComponents/schemas/pokemonStructure.js');
-
 // Set json custom functions on our bot
 client.jsonHandler = jsonHandler;
 
@@ -27,9 +24,6 @@ client.modalHandlers = new Map();
 
 // Set all custom components on our client
 client.components = componentsRouter(client);
-
-// Set all pokemon custom components on our client
-client.pokemon = pokemonStructure(client);
 
 // Use Js collections to save all commands as a list
 client.commands = new Collection();
@@ -72,5 +66,5 @@ for (const file of eventFiles) {
 
 // Log in to Discord with your client's token
 client.login(token).catch(err => {
-    console.error(`Erro no login: ${err.message}`);
+    console.error(`Login error: ${err.message}`);
 });
