@@ -1,8 +1,11 @@
 // Our apis
-const apis = [{ name: 'Pokemon V2', key: 'https://pokeapi.co/api/v2/pokemon/1'}];
+const apis = [/*{ name: 'Pokemon V2', key: 'https://pokeapi.co/api/v2/pokemon/1'}*/];
 
 // Check api main function
 async function getApiData(apis) {
+	// Check api list
+	if (apis == []) return console.log('Api list empty, stop api checking!');
+
 	// Execute some functions for all apis
 	apis.forEach(async (api) => {
 		// Check log
