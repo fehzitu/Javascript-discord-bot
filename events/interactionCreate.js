@@ -105,6 +105,8 @@ module.exports = {
 	    			content: 'What you said was sent to Agatha 👍',
 	    			flags: MessageFlags.Ephemeral
 	    		});
+
+	    		// Get modal interaction by any id
 	    	} catch (error) {
 	    		console.error(error);
 	    		if (interaction.replied || interaction.deferred) {
