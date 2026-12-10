@@ -14,7 +14,7 @@ module.exports = {
 	
 	        // Command error log
 	    	if (!command) {
-	    		console.error(`No command matching ${interaction.commandName} was found`);
+	    		console.error(`${interaction.commandName} não é um comando válido`);
 
 	    		return;
 	    	};
@@ -37,7 +37,7 @@ module.exports = {
 		            const expiredTimestamp = Math.round(expirationTime / 1_000);
 
 		            return interaction.reply({
-		                content: `Don't spam /\`${command.data.name}\` please. Wait <t:${expiredTimestamp}:R>.`,
+		                content: `Sem floodar /\`${command.data.name}\` agora espere <t:${expiredTimestamp}:R>.`,
 		                flags: MessageFlags.Ephemeral
 		            });
 		        };
@@ -49,7 +49,7 @@ module.exports = {
 	    
 	        // Command handler
 	    	try {
-	    		console.log(interaction.user.globalName, `used: /${interaction.commandName}`);
+	    		console.log(interaction.user.globalName, `usou: /${interaction.commandName}`);
 
 	    		await command.execute(interaction);
 	    	} catch (error) {
@@ -57,12 +57,12 @@ module.exports = {
 
 	    		if (interaction.replied || interaction.deferred) {
 	    			await interaction.followUp({
-	    				content: 'There was an error while executing this command!',
+	    				content: '[Erro] Tivemos problemas ao executar esse comando',
 	    				flags: MessageFlags.Ephemeral,
 	    			});
 	    		} else {
 	    			await interaction.reply({
-	    				content: 'There was an error while executing this command!',
+	    				content: '[Erro] Tivemos problemas ao executar esse comando',
 	    				flags: MessageFlags.Ephemeral,
 	    			});
 	    		};
@@ -72,7 +72,7 @@ module.exports = {
 	    	const logic = interaction.client.buttonHandlers.get(interaction.customId);
 
 	    	if (!logic) await interaction.reply({
-	    				content: 'This button dont have any logic!',
+	    				content: 'Esse botão não tem lógica programada❗️',
 	    				flags: MessageFlags.Ephemeral
 	    			});
 
@@ -83,12 +83,12 @@ module.exports = {
 	    		console.error(error);
 	    		if (interaction.replied || interaction.deferred) {
 	    			await interaction.followUp({
-	    				content: 'There was an error while executing this button!',
+	    				content: '[Erro] Tivemos problemas ao processar esse botão',
 	    				flags: MessageFlags.Ephemeral
 	    			});
 	    		} else {
 	    			await interaction.reply({
-	    				content: 'There was an error while executing this button!',
+	    				content: '[Erro] Tivemos problemas ao processar esse botão',
 	    				flags: MessageFlags.Ephemeral
 	    			});
 	    		};
@@ -98,9 +98,9 @@ module.exports = {
 	    	const logic = interaction.client.modalHandlers.get(interaction.customId);
 
 	    	// Default modal handler
-			if (interaction.customId === 'defaultModal') {
+			if (interaction.customId ==='defaultModal') {
 				return interaction.reply({
-					content: 'What you said was sent to Agatha 👍',
+					content: 'Enviamos para Agatha 👍',
 					flags: MessageFlags.Ephemeral
 				});
 			};
@@ -109,8 +109,8 @@ module.exports = {
 			if (!logic) {
 				return interaction.reply({
 					content: interaction.customId === 'noId'
-						? 'This modal does not have a usable "id" ❓️'
-						: 'This modal does not have any logic!',
+						? 'Esse modal não tem um "id" válido ❓️'
+						: 'Esse modal não tem lógica programada ❗️',
 					flags: MessageFlags.Ephemeral
 				});
 			};
@@ -123,12 +123,12 @@ module.exports = {
 		
 				if (interaction.replied || interaction.deferred) {
 					await interaction.followUp({
-						content: 'There was an error while executing this modal!',
+						content: '[Erro] Tivemos problemas ao processar esse modal',
 						flags: MessageFlags.Ephemeral
 					});
 				} else {
 					await interaction.reply({
-						content: 'There was an error while executing this modal!',
+						content: '[Erro] Tivemos problemas ao processar esse botão',
 						flags: MessageFlags.Ephemeral
 					});
 				};

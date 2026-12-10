@@ -7,6 +7,6 @@ module.exports = {
 	    if (message.author.bot) return;
 
 	    // Message log
-	    console.log(message.author.globalName, `say: ${message.content}`);
+	    console.log(message.author.globalName, `disse: ${message.content}`);
 	}
 };
