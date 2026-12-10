@@ -46,7 +46,7 @@ for (const folder of commandFolders) {
 		if ('data' in command && 'execute' in command) {
 			client.commands.set(command.data.name, command);
 		} else {
-			console.warn(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`);
+			console.warn(`[AVISO] O comando em ${filePath} faltou a propriedade "data" ou "execute"`);
 		};
 	}
 };
@@ -66,5 +66,5 @@ for (const file of eventFiles) {
 
 // Log in to Discord with your client's token
 client.login(token).catch(err => {
-    console.error(`Login error: ${err.message}`);
+    console.error(`Erro no login: ${err.message}`);
 });
