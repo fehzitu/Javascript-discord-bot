@@ -80,3 +80,24 @@ function createModal(client) {
 };
 
 module.exports = { createModal };
+
+// Modal component example //
+/*
+const myModal = client.components.createModal({
+	id: 'modalIdHere',
+	title: 'modalTitleHere',
+	fields: [{
+		label: Field 1,
+		placeholder: Placeholder text input,
+		style: 'short'
+	}, {
+		label: Field 2,
+		placeholder: Placeholder text input,
+		style: 'long'
+	}],
+	logic: async (interaction) => {
+		// Response example
+		await interaction.reply('Modal response')
+	}
+});
+*/
