@@ -5,7 +5,7 @@ const path = require('node:path');
 // Function to check if an folder or file exist
 function check(type, item) {
 	// Falsy check
-	if (!type || !item) return console.log('Missing "type" or "path" on json checker');
+	if (!type || !item) return console.log('Faltando "type" ou "path" no json checker');
 
 	// Path system type
 	if (type == 'file') {
@@ -21,7 +21,7 @@ function check(type, item) {
 		// Result
 		return fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()? true: false;
 	} else {
-		return console.log('Invalid type on json checker! Please use "file" or "folder"');
+		return console.log('Tipo inválido no parmetro! Use "file" ou "folder"');
 	};
 };
 
