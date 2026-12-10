@@ -19,7 +19,7 @@ for (const folder of commandFolders) {
 		if ('data' in command && 'execute' in command) {
 			commands.push({...command.data.toJSON(), integration_types: [0, 1], contexts: [0, 1, 2]});
 		} else {
-			console.warn(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property`);
+			console.warn(`[AVISO] O comando em ${filePath} faltou a propriedade "data" ou "execute"`);
 		};
 	}
 };
@@ -30,12 +30,12 @@ const rest = new REST().setToken(token);
 // and deploy your commands!
 (async () => {
 	try {
-		console.log(`Started refreshing ${commands.length} commands`);
+		console.log(`Recarregando ${commands.length} comandos`);
 
 		// The put method is used to fully refresh all commands in the guild with the current set
 		const data = await rest.put(Routes.applicationCommands(clientId), { body: commands });
 
-		console.log(`Successfully reloaded ${data.length} commands`);
+		console.log(`Carregado com sucesso ${data.length} comandos`);
 	} catch (error) {
 		// And of course, make sure you catch and log any errors!
 		console.error(error);
