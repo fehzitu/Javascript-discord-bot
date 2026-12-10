@@ -1,4 +1,4 @@
-## 👑 Javascript discord Bot
+## 👑 Javascript discord Bot (PT-BR)
 > Official bot of the my Discord server.  
 > Built to apply and improve JavaScript skills using Node.js and Discord.js.
 

@@ -6,12 +6,12 @@ function createModal(client) {
 		// Default modal
 		const defaultModal = new ModalBuilder()
 		.setCustomId('defaultModal')
-		.setTitle(`Agatha.gg ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users ✨️`);
+		.setTitle(`Agatha.gg ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} usuários ✨️`);
 
 		// Minimal modal requirements
 		const defaultInput = new TextInputBuilder()
 		.setCustomId('defaultModalLabel')
-		.setLabel('Say something to Agatha here:')
+		.setLabel('Diga algo para Agatha aqui:')
 		.setStyle(TextInputStyle.Short)
 		.setRequired(true);
 
@@ -23,11 +23,11 @@ function createModal(client) {
 		if (!modal || Object.keys(modal).length === 0) return defaultModal;
 
 		// Modal detail
-		let title = modal.title || 'No title modal❓️';
+		let title = modal.title || 'Modal sem título❓️';
 		const id = modal.id || 'noId';
 
-		if (!modal.id) title = 'No id modal❓️';
-		if (!modal.title && !modal.id) title = 'No title and id modal❓️';
+		if (!modal.id) title = 'Modal sem id❓️';
+		if (!modal.title && !modal.id) title = 'Modal sem título e sem id❓️';
 
 		// Final modal
 		const finalModal = new ModalBuilder()
@@ -37,7 +37,7 @@ function createModal(client) {
 		// Custom modal input
 		const customInput = new TextInputBuilder()
 		.setCustomId(id)
-		.setLabel('Say anything:')
+		.setLabel('Diga algo:')
 		.setStyle(TextInputStyle.Short)
 		.setRequired(true);
 
