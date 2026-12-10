@@ -4,7 +4,7 @@ const { ButtonBuilder, ButtonStyle } = require('discord.js');
 function createButton(buttons) {
 	// Add Agatha button
 	const agathaButton = new ButtonBuilder()
-	.setLabel('Add me')
+	.setLabel('Me adicione')
 	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
 	.setStyle(ButtonStyle.Link);
 
@@ -21,12 +21,12 @@ function createButton(buttons) {
 	// Customize all buttons
 	buttons.forEach(button => {
 		// Buttons detail
-		let label = button.label || 'No label button❓️';
+		let label = button.label || 'Botão sem label m❓️';
 		const id = button.id || crypto.randomUUID();
-		if (!button.id) label = 'No id button❓️'
+		if (!button.id) label = 'Botão sem id❓️'
 
 		// Check if are an empty object
-		if (!button.label && !button.id) label = 'No label and id button❓️';
+		if (!button.label && !button.id) label = 'Botão sem id e sem label❓️';
 
 		// Final button
 		const finalButton = new ButtonBuilder()
