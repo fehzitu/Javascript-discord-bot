@@ -6,7 +6,7 @@ module.exports = {
     once: true,
     execute(client) {
     	// Creating a custom activity
-    	client.user.setActivity(`Watching ${client.guilds.cache.size} servers 👀\nPlaying with ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} users 🎮\nAgatha.gg 💜`, {
+    	client.user.setActivity(`Cuidando de ${client.guilds.cache.size} servidores 👀\n Jogando com ${client.guilds.cache.reduce((total, guild) => total + guild.memberCount, 0).toLocaleString('pt-BR')} pessoas 🎮\nAgatha.gg 💜`, {
             type: ActivityType.Watching
         });
 
@@ -14,6 +14,6 @@ module.exports = {
         client.user.setStatus('idle');
 
     	// Log if bot is online
-        console.log(`Our bot / app (${client.user.username}) is now online\n`);
+        console.log(`Nosso bot / app (${client.user.username}) está online\n`);
     }
 };
