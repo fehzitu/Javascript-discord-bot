@@ -22,11 +22,11 @@ function createEmbed(embed) {
 	});
 
 	// Check embed
-	if (embed == undefined || embed.length == 0) return defaultEmbed;
+	if (embed == 'default' || embed == undefined) return defaultEmbed;
 
 	// Embed details
-	const title = embed[0].title || 'Embed sem título❓️';
-	const desc = embed[0].desc || 'Embed sem descrição❓️';
+	const title = embed.title || 'Embed sem título❓️';
+	const desc = embed.desc || 'Embed sem descrição❓️';
 
 	// Save our custom embed
 	const customEmbed = new EmbedBuilder()
@@ -43,3 +43,13 @@ function createEmbed(embed) {
 };
 
 module.exports = { createEmbed };
+
+// Embed component example //
+/*
+const defaultEmbed = client.components.createEmbed('default');
+
+const embed = client.components.createEmbed({
+	title: 'embedTitleHere',
+	desc: 'embedDescriptionHere'
+});
+*/
