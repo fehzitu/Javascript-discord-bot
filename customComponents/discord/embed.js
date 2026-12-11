@@ -12,8 +12,7 @@ function createEmbed(embed) {
 	})
 	.setTitle('Me adicione!')
 	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
-	.setThumbnail('https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048')
-	.setDescription('**Talvez eu possa te ajudar, e caso voc queira me ajudar com alguma coisa entre em contato com meus adiministradores: <@830634043560296468> | <@1335722284576407562>**')
+	.setDescription('**Talvez eu possa te ajudar, e caso você queira me ajudar com alguma coisa entre em contato com meus adiministradores:\n<@830634043560296468> | <@1335722284576407562>**')
 	.setImage('https://cdn.discordapp.com/banners/1558343046934827042/1cf21ba9bcc0062f73883005c0e0052d.webp?size=2048')
 	.setTimestamp()
 	.setFooter({
