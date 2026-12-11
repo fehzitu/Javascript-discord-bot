@@ -20,7 +20,7 @@ function createModal(client) {
 		);
 
 		// Check modal
-		if (!modal || Object.keys(modal).length === 0) return defaultModal;
+		if (!modal || modal == 'default' || Object.keys(modal).length === 0) return defaultModal;
 
 		// Modal detail
 		let title = modal.title || 'Modal sem título❓️';
@@ -83,7 +83,9 @@ module.exports = { createModal };
 
 // Modal component example //
 /*
-const myModal = client.components.createModal({
+const defaultModal = client.components.createModal('default');
+
+const modal = client.components.createModal({
 	id: 'modalIdHere',
 	title: 'modalTitleHere',
 	fields: [{

@@ -9,7 +9,7 @@ function createButton(buttons) {
 	.setStyle(ButtonStyle.Link);
 
 	// Check buttons
-	if (buttons == undefined || buttons.length == 0) return {
+	if (buttons == 'default' || buttons == undefined || buttons.length == 0) return {
 		components: [agathaButton],
 		logics: {}
 	};
@@ -48,3 +48,10 @@ function createButton(buttons) {
 };
 
 module.exports = { createButton };
+
+// Button component example //
+/*
+const defaultButton = client.components.createButton('default');
+
+const button = client.components.createButton({});
+*/
