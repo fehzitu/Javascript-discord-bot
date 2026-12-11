@@ -9,7 +9,7 @@ function createButton(buttons) {
 	.setStyle(ButtonStyle.Link);
 
 	// Check button
-	if (!buttons || buttons == 'default') return {
+	if (!buttons || buttons == undefined || buttons == 'default') return {
 		components: [agathaButton],
 		logics: {}
 	};

@@ -7,7 +7,19 @@ const { createButton } = require('./button.js');
 function createButtonRow(client) {
 	return function(buttons) {
 		// Check button
-		if (!buttons || buttons == 'default') return console.log('"Button row" está vazia, adicione alguns botões!');
+		if (!buttons || buttons == undefined || buttons == 'default') {
+			// Default button
+			const finalButton = createButton('default');
+
+			// Default row
+			const row = new ActionRowBuilder(finalButton);
+
+			// Return our buttons and logic
+			return {
+				components: row,
+				logics: finalButton.logics
+			};
+		};
 
 		// Create our row
 		const row = new ActionRowBuilder();

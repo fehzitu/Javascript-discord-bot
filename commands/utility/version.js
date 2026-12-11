@@ -8,7 +8,7 @@ module.exports = {
 		const embed = interaction.client.components.createEmbed();
 
 		// Default row
-		const row = interaction.client.components.createButtonRow();
+		const row = interaction.client.components.createButtonRow('default');
 
 		// Response
 	    const response = await interaction.reply({
