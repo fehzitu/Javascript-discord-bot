@@ -8,13 +8,13 @@ function createButton(buttons) {
 	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
 	.setStyle(ButtonStyle.Link);
 
-	// Check buttons
-	if (buttons == 'default' || buttons == undefined || buttons.length == 0) return {
+	// Check button
+	if (!buttons || buttons == 'default') return {
 		components: [agathaButton],
 		logics: {}
 	};
 
-	// Save our custom buttons
+	// Save our custom button
 	const components = [];
     const logics = {};
 

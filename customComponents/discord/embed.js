@@ -22,7 +22,7 @@ function createEmbed(embed) {
 	});
 
 	// Check embed
-	if (embed == 'default' || embed == undefined) return defaultEmbed;
+	if (!embed || embed == 'default') return defaultEmbed;
 
 	// Embed details
 	const title = embed.title || 'Embed sem título❓️';

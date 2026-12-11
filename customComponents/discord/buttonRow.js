@@ -7,7 +7,7 @@ const { createButton } = require('./button.js');
 function createButtonRow(client) {
 	return function(buttons) {
 		// Check button
-		if (buttons == undefined || buttons == 'default' || buttons.length == 0) return console.log('"Button row" está vazia, adicione alguns botões!');
+		if (!buttons || buttons == 'default') return console.log('"Button row" está vazia, adicione alguns botões!');
 
 		// Create our row
 		const row = new ActionRowBuilder();

@@ -20,7 +20,7 @@ function createModal(client) {
 		);
 
 		// Check modal
-		if (!modal || modal == 'default' || Object.keys(modal).length === 0) return defaultModal;
+		if (!modal || modal == 'default') return defaultModal;
 
 		// Modal detail
 		let title = modal.title || 'Modal sem título❓️';
