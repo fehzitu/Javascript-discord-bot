@@ -7,3 +7,8 @@ function createEmptyRow() {
 };
 
 module.exports = { createEmptyRow };
+
+// Empty row component example //
+/*
+const row = client.components.createEmptyRow();
+*/

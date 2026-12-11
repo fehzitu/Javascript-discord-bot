@@ -10,13 +10,13 @@ function createEmbed(embed) {
 		iconURL: 'https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048',
 		url: 'https://discord.com/oauth2/authorize?client_id=1558343046934827042'
 	})
-	.setTitle('Me adicione ao seu servidor!')
+	.setTitle('Me adicione!')
 	.setURL('https://discord.com/oauth2/authorize?client_id=1558343046934827042')
 	.setThumbnail('https://cdn.discordapp.com/avatars/1558343046934827042/c6c2762f101cacf892249f9729592e29.webp?size=2048')
 	.setDescription('**Talvez eu possa te ajudar**')
 	.addFields([{
-		name: '**Se quiser me ajudar a crescer de alguma maneira contate:**',
-		value: '[**b3LL / Kary**](https://discord.com/oauth2/authorize?client_id=1558343046934827042)'
+		name: '**Se quiser me ajudar a crescer de alguma maneira contate: [**b3LL / Kary**](https://discord.com/oauth2/authorize?client_id=1558343046934827042)**',
+		value: '(Agradeço a ajuda!)'
 	}])
 	.setImage('https://cdn.discordapp.com/banners/1558343046934827042/1cf21ba9bcc0062f73883005c0e0052d.webp?size=2048')
 	.setTimestamp()
