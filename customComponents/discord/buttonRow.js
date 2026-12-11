@@ -6,6 +6,9 @@ const { createButton } = require('./button.js');
 // Row components must be an array, empty or not
 function createButtonRow(client) {
 	return function(buttons) {
+		// Check button
+		if (buttons == undefined || buttons == 'default' || buttons.length == 0) return console.log('"Button row" está vazia, adicione alguns botões!');
+
 		// Create our row
 		const row = new ActionRowBuilder();
 	
@@ -29,3 +32,10 @@ function createButtonRow(client) {
 };
 
 module.exports = { createButtonRow };
+
+// Button row component example //
+/*
+const defaultRow = client.components.createButtonRow('default');
+
+const row = client.components.createButtonRow(button);
+*/
