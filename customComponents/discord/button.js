@@ -53,5 +53,12 @@ module.exports = { createButton };
 /*
 const defaultButton = client.components.createButton('default');
 
-const button = client.components.createButton({});
+const button = client.components.createButton({
+	label: 'buttonTextHere',
+	id: 'buttonIdHere',
+	logic: async (interaction) => {
+		// Response example
+		await interaction.reply('Button response')
+	}
+});
 */
