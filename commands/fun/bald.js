@@ -2,12 +2,12 @@ const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
     cooldown: 5,
-	data: new SlashCommandBuilder().setName('version').setDescription('Mostra a versão da Agatha'),
+	data: new SlashCommandBuilder().setName('calvo').setDescription('Veja o quão calvo você é'),
 	async execute(interaction) {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
-			title: 'test',
-			desc: 'desc tesy'
+			title: 'Title',
+			desc: 'description'
 		});
 
 		// Response
