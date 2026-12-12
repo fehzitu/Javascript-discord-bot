@@ -51,4 +51,17 @@ const embed = client.components.createEmbed({
 	title: 'embedTitleHere',
 	desc: 'embedDescriptionHere'
 });
+
+// Aditional details //
+embed
+.setAuthor({
+	name 'nameHere',
+	iconURL: 'imageUrlHere',
+	url: 'clickUrlLinkHere' (opitional)
+})
+.addFields([{
+	name: 'field title',
+	value: '\u200B'
+}])
+.setImage('imageUrlHere')
 */
