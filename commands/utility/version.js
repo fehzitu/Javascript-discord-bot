@@ -11,27 +11,9 @@ module.exports = {
 		const row = interaction.client.components.createButtonRow('default');
 
 		// Response
-	    const response = await interaction.reply({
+	    await interaction.reply({
 	    	embeds: [embed],
-	    	components: [row.components],
-	    	// withResponse is a param to add reacrions
-	    	withResponse: true
+	    	components: [row.components]
 	    });
-
-		// Get message resource from interaction response
-		const message = await response.resource.message;
-
-	    // Add reactions to message
-	    if (interaction.inGuild() || interaction.context !== 2) {
-	    	await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('❤️')}/@me`);
-
-		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('👑')}/@me`);
-
-		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('✨')}/@me`);
-
-		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('🪐')}/@me`);
-
-		    await interaction.client.rest.put(`/channels/${message.channelId}/messages/${message.id}/reactions/${encodeURIComponent('💫')}/@me`);
-	    };
 	}
 };
