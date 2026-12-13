@@ -1,22 +1,22 @@
 const { SlashCommandBuilder } = require('discord.js');
 
 module.exports = {
-    cooldown: 5,
+    cooldown: 300,
 	data: new SlashCommandBuilder().setName('calvo').setDescription('Veja o quão calvo você é'),
 	async execute(interaction) {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
-			title: 'Agatha.gg',
+			title: '🎮 Agatha.gg',
 			desc: '/calvo <> @bellzitu'
 		});
 
 		// Aditional itens to embed
 		embed
-		.setAuthor({
-			name: ':video_game: Agatha.gg',
-			// iconURL: 'imageLinkHere',
+		//.setAuthor({
+			//name: 'nameHere',
+			//iconURL: 'imageLinkHere',
 			//url: 'imageUrlHere'
-		})
+		//})
 		.addFields([{
 			name: '**🔮 𝗧𝗘𝗦𝗧𝗘 𝗗𝗘 𝗖𝗔𝗟𝗩𝗜𝗖𝗜𝗘**',
 			value: '**b3LLziTuh é 72% calvo**'
