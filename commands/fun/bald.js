@@ -21,7 +21,7 @@ module.exports = {
 			//name: 'nameHere',
 			//value: 'valueHere'
 		//}])
-		//.setImage('')
+		.setImage('https://cdn.discordapp.com/attachments/1568806034947186848/1581767177428795422/image0.jpg?ex=6b204efa&is=6b1efd7a&hm=7d5e10e49b28b4ebc29800f3a61a2cc149df50f512d0ee9ba74c521dd0155319&')
 
 		// Response
 	    const response = await interaction.reply({
