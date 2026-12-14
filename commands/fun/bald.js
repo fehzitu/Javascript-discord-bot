@@ -17,15 +17,15 @@ module.exports = {
 		// Structure the final result
 		let bar;
 		if (percentage == 0) bar = percentageBar[11];
-		if (percentage >= 1 && percentage <= 10) bar = percentageBar[10];
-		if (percentage >= 11 && percentage <= 20) bar = percentageBar[9];
-		if (percentage >= 21 && percentage <= 30) bar = percentageBar[8];
-		if (percentage >= 31 && percentage <= 40) bar = percentageBar[7];
-		if (percentage >= 41 && percentage <= 50) bar = percentageBar[6];
-		if (percentage >= 51 && percentage <= 60) bar = percentageBar[5];
-		if (percentage >= 61 && percentage <= 70) bar = percentageBar[4];
-		if (percentage >= 71 && percentage <= 80) bar = percentageBar[3];
-		if (percentage >= 81 && percentage <= 90) bar = percentageBar[2];
+		if (percentage >= 1 && percentage <= 9) bar = percentageBar[10];
+		if (percentage >= 10 && percentage <= 19) bar = percentageBar[9];
+		if (percentage >= 20 && percentage <= 29) bar = percentageBar[8];
+		if (percentage >= 30 && percentage <= 39) bar = percentageBar[7];
+		if (percentage >= 40 && percentage <= 49) bar = percentageBar[6];
+		if (percentage >= 50 && percentage <= 59) bar = percentageBar[5];
+		if (percentage >= 60 && percentage <= 69) bar = percentageBar[4];
+		if (percentage >= 70 && percentage <= 79) bar = percentageBar[3];
+		if (percentage >= 80 && percentage <= 89) bar = percentageBar[2];
 		if (percentage >= 90 && percentage <= 99) bar = percentageBar[1];
 		if (percentage == 100) bar = percentageBar[0];
 
