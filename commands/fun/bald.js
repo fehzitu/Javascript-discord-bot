@@ -32,7 +32,7 @@ module.exports = {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: '**🔮 𝗧𝗘𝗦𝗧𝗘 𝗗𝗘 𝗖𝗔𝗟𝗩𝗜𝗖𝗜𝗘**',
-			desc: `**b3LLziTuh é: ${percentage}% calvo\n${bar}**`
+			desc: `**b3LLziTuh é:\n${bar} ${percentage}% calvo**`
 		});
 
 		// Aditional itens to embed
