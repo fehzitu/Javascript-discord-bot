@@ -12,12 +12,27 @@ module.exports = {
 
 		// Get a random value
 		const percentage = Math.floor(Math.random() * 101);
-		const percentageBar = '[ █ █ █ █ █ █ █ █ █ █ ] 100%';
+		const percentageBar = ['[ █ █ █ █ █ █ █ █ █ █ ]', '[ █ █ █ █ █ █ █ █ █ [] ]', '[ █ █ █ █ █ █ █ █ [] [] ]', '[ █ █ █ █ █ █ █ [] [] [] ]', '[ █ █ █ █ █ █ [] [] [] [] ]', '[ █ █ █ █ █ [] [] [] [] [] ]', '[ █ █ █ █ [] [] [] [] [] [] ]', '[ █ █ █ [] [] [] [] [] [] [] ]', '[ █ █ [] [] [] [] [] [] [] [] ]', '[ █ [] [] [] [] [] [] [] [] [] ]', '[ [] [] [] [] [] [] [] [] [] [] ]'];
+
+		// Structure the final result
+		let bar;
+		if (percentage == 0) bar = percentageBar[11];
+		if (percentage >= 1 && percentage <= 10) bar = percentageBar[10];
+		if (percentage >= 11 && percentage <= 20) bar = percentageBar[9];
+		if (percentage >= 21 && percentage <= 30) bar = percentageBar[8];
+		if (percentage >= 31 && percentage <= 40) bar = percentageBar[7];
+		if (percentage >= 41 && percentage <= 50) bar = percentageBar[6];
+		if (percentage >= 51 && percentage <= 60) bar = percentageBar[5];
+		if (percentage >= 61 && percentage <= 70) bar = percentageBar[4];
+		if (percentage >= 71 && percentage <= 80) bar = percentageBar[3];
+		if (percentage >= 81 && percentage <= 90) bar = percentageBar[2];
+		if (percentage >= 90 && percentage <= 99) bar = percentageBar[1];
+		if (percentage == 100) bar = percentageBar[0];
 
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: '**🔮 𝗧𝗘𝗦𝗧𝗘 𝗗𝗘 𝗖𝗔𝗟𝗩𝗜𝗖𝗜𝗘**',
-			desc: '**b3LLziTuh é:\n[ █ █ █ █ █ █ █ █ █ █ ] 100% calvo**'
+			desc: `**b3LLziTuh é: ${percentage}% calvo\n${bar}**`
 		});
 
 		// Aditional itens to embed
