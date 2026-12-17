@@ -17,6 +17,12 @@ module.exports = {
 		// Structure the final result
 		const bar = percentageBar[percentage === 100 ? 0 : 11 - Math.floor((percentage / 10) + 1)];
 
+		// Random idiot phrases
+		const idiotPhrases = ['É a definição de idiotice. Não existe ser mais idiota que isso.', 'A idiotice é praticamente sua segunda personalidade.', 'Respira idiotice, vive idiotice e sonha com idiotice.', 'É idiota até quando tenta não ser.', 'É difícil encontrar alguém tão idiota.', 'Está acima da média, mas ainda falta um pouco de idiotice.', 'Tem seus momentos de idiotice.', 'A idiotice aparece de vez em quando, por acidente.', 'Já nasceu com potencial, mas não desenvolveu.', 'A idiotice passou longe e nem olhou para trás.', 'Não tem idiotice nem para ser chamado de idiota.'];
+
+		// Structure the final result
+		const phrase = idiotPhrases[percentage === 100 ? 0 : 11 - Math.floor((percentage / 10) + 1)];
+
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: '**🔮 𝗧𝗘𝗦𝗧𝗘 𝗗𝗘 𝗜𝗗𝗜𝗢𝗧𝗜𝗖𝗘**',
@@ -36,5 +42,6 @@ module.exports = {
 	    await interaction.reply({
 	    	embeds: [embed]
 	    });
+	    await interaction.followUp(`**🤤 ${phrase}**`);
 	}
 };
