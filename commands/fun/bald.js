@@ -17,6 +17,12 @@ module.exports = {
 		// Structure the final result
 		const bar = percentageBar[percentage === 100 ? 0 : 11 - Math.floor((percentage / 10) + 1)];
 
+		// Random bald phrases
+		const baldPhrases = ['O barbeiro já desistiu. Não existe mais nada para cortar.', 'O couro cabeludo tem mais protagonismo que o próprio rosto.', 'O vento não encontra resistência alguma nessa cabeça.', 'O shampoo é praticamente um investimento desnecessário.', 'A entrada já está virando estacionamento.', 'O cabelo está começando a abandonar o barco.', 'Já dá pra perceber alguns sinais de desmatamento.', 'O pente ainda é útil, mas está ficando entediado.', 'O cabelo está firme e forte, sem grandes ameaças.', 'A cabeleira está em plena atividade. Nenhum sinal de perigo.', 'Cabelo de sobra! O único problema é saber o que fazer com ele.'];
+
+    	// Structure the final result
+		const phrase = baldPhrases[percentage === 100 ? 0 : 11 - Math.floor((percentage / 10) + 1)];
+
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: '**🔮 𝗧𝗘𝗦𝗧𝗘 𝗗𝗘 𝗖𝗔𝗟𝗩𝗜𝗖𝗜𝗘**',
@@ -36,5 +42,6 @@ module.exports = {
 	    await interaction.reply({
 	    	embeds: [embed]
 	    });
+	    await interaction.followUp(`😞 ** ${phrase}**`);
 	}
 };
