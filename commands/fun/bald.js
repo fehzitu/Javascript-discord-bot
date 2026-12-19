@@ -26,7 +26,7 @@ module.exports = {
 		// Create our default embed
 		const embed = interaction.client.components.createEmbed({
 			title: '**🔮𝗥𝗘𝗦𝗨𝗟𝗧𝗔𝗗𝗢**',
-			desc: `**b3LLziTuh é:\n${bar} ${percentage}% calvo**`
+			desc: `**b3LLziTuh é:\n${bar} ${percentage}% ${interaction.commandName}**`
 		});
 
 		// Aditional itens to embed
